@@ -1,0 +1,631 @@
+[
+  {
+    "id": 481,
+    "question": "For maintaining Viscosity of HFO we have to,",
+    "type": "single",
+    "options": [
+      "Heat the fuel",
+      "Cool the fuel",
+      "Don’t heat or cool it",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 482,
+    "question": "Hydrophore system consist of",
+    "type": "multi",
+    "options": [
+      "Pressure tank",
+      "Pressure switch",
+      "FO pump",
+      "Multistage pump",
+      "None of the above"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 483,
+    "question": "What joint material is used in S.W line",
+    "type": "single",
+    "options": [
+      "Felt",
+      "Thermal Material",
+      "Rubber",
+      "Sponge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 484,
+    "question": "Ring type joint gasket used to seal flanged connections subject to,",
+    "type": "single",
+    "options": [
+      "S.W line",
+      "L.O line",
+      "High pressure and temperature line",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 485,
+    "question": "To prevent leakage between two joining flanges we use,",
+    "type": "single",
+    "options": [
+      "Gland packing",
+      "Gasket",
+      "Dr. Fixit",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 486,
+    "question": "How many gauge-glasses are provided on an oil fired boiler",
+    "type": "single",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 487,
+    "question": "Fresh water generator on the ships produces",
+    "type": "single",
+    "options": [
+      "Drinking water",
+      "Fresh water from sea water",
+      "Sea water from fresh water",
+      "Clean water from bilge water"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 488,
+    "question": "Identify the Equipment",
+    "type": "single",
+    "options": [
+      "Fresh water generator",
+      "Boiler",
+      "Oily water separator",
+      "Pumps"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_488_1.webp"
+    ]
+  },
+  {
+    "id": 489,
+    "question": "Identify the following part",
+    "type": "single",
+    "options": [
+      "Rubber Gasket",
+      "Steam gasket",
+      "Metal Gasket",
+      "Flange"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_489_1.webp"
+    ]
+  },
+  {
+    "id": 490,
+    "question": "What Maintenance task should be carried out on Filters",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection.",
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 491,
+    "question": "Identify the item",
+    "type": "single",
+    "options": [
+      "Auto Clean Filter",
+      "Duplex Filter",
+      "Primery Filter",
+      "Strainer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_491_1.webp"
+    ]
+  },
+  {
+    "id": 492,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Centrifugal separators"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_492_1.webp"
+    ]
+  },
+  {
+    "id": 493,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Hydrophore"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_493_1.webp"
+    ]
+  },
+  {
+    "id": 494,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Hydrophore"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_494_1.webp"
+    ]
+  },
+  {
+    "id": 495,
+    "question": "Identify the items: 2,4, 5 and 6",
+    "type": "multi",
+    "options": [
+      "Main Engine",
+      "flywheel",
+      "Gear Box",
+      "Shaft Generator",
+      "Stern Tube",
+      "Propeller shaft",
+      "Propeller"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_495_1.webp"
+    ]
+  },
+  {
+    "id": 496,
+    "question": "Identify the Given Fig:",
+    "type": "single",
+    "options": [
+      "Strainer",
+      "Auto clean Filter",
+      "Primery Filter",
+      "Duplex Filter"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_496_1.webp"
+    ]
+  },
+  {
+    "id": 497,
+    "question": "Centrifugal separators are very efficient machines for removing water and solid suspended particles from fuel oils and lubricating oils.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 498,
+    "question": "Strainer is name given to the equipment that separates large particles such as sand and other solid particles",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 499,
+    "question": "Strainers are fitted on the suction side of pumps",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 500,
+    "question": "The common name for the diesel for ships is 'Marine Diesel Oil",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 501,
+    "question": "The fuel oil used in diesel engines on board is of very low quality and is called Heavy Fuel Oil (HFO)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 502,
+    "question": "Lube Oil does not prevents wear and tear of machinery parts",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 503,
+    "question": "Identify the Item",
+    "type": "single",
+    "options": [
+      "Special air nozzle",
+      "Auto clean filter",
+      "Strainer",
+      "Water Nozzle"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_503_1.webp"
+    ]
+  },
+  {
+    "id": 504,
+    "question": "Identify the Parts 1,2,5,and 7",
+    "type": "multi",
+    "options": [
+      "Bowl",
+      "Vertical Shaft",
+      "Frame",
+      "Gear Pump",
+      "Horizontal Shaft",
+      "Spiral Gear",
+      "Motor",
+      "Frame Cover",
+      "Friction Clutch"
+    ],
+    "answers": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "images": [
+      "images/q_504_1.webp"
+    ]
+  },
+  {
+    "id": 505,
+    "question": "Identify the Parts 1,2,3, 6 and 7",
+    "type": "multi",
+    "options": [
+      "Burner Assy",
+      "Fan",
+      "Cover Plate",
+      "Funnel Base",
+      "Lower Drum",
+      "Inspection Hole",
+      "Cover",
+      "Water Tube",
+      "Upper Drum"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4,
+      8
+    ],
+    "images": [
+      "images/q_505_1.webp"
+    ]
+  },
+  {
+    "id": 506,
+    "question": "Meat and Fish room are maintained at ______ degree celsius and vegetable and Diary room at _______ Degree celsius. Seamanship,",
+    "type": "multi",
+    "options": [
+      "-18",
+      "-15",
+      "-5",
+      "5",
+      "18",
+      "-10"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 507,
+    "question": "An Oily Water Separator removes the oil traces from the bilge water",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 508,
+    "question": "Identify the Domestic Fridge System parts 1, 2 ,3 and 4",
+    "type": "multi",
+    "options": [
+      "Compressor",
+      "Condenser",
+      "Evaporator",
+      "Expansion Device",
+      "Motor",
+      "Cooler",
+      "Hear exchanger"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_508_1.webp"
+    ]
+  },
+  {
+    "id": 509,
+    "question": "In OWS, If oil content is more than 15 ppm , water is again put back to the ____________.",
+    "type": "single",
+    "options": [
+      "Bilge water holding tank.",
+      "Seawage tank",
+      "Dirty oil tank",
+      "Daily Tank"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 510,
+    "question": "All diesel engines are on board fall in the category of ____________________",
+    "type": "single",
+    "options": [
+      "Internal Combustion Engine",
+      "External Combustion engine",
+      "Compression Ignition Engine",
+      "Medium combustion engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 511,
+    "question": "The piston and cylinder are matched pafts, fitted closely to allow the piston to glide easily with little clearance at the sides within the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 512,
+    "question": "The top of the cylinder is closed and has a space for the combustion chamber.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 513,
+    "question": "The connecting rod transmits the up-and-down motion of the piston to the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 514,
+    "question": "When the piston is at the highest point in the cylinder, the position is called the Top Dead Center (TDC)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 515,
+    "question": "When the piston is at its lowest point in the cylinder, the position is called the Bottom Dead Center (BDC).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 516,
+    "question": "When the piston is at the lowest point in the cylinder, the position is called the Top Dead Center (TDC)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 517,
+    "question": "When the piston is at its highest point in the cylinder, the position is called the Bottom Dead Center (BDC).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 518,
+    "question": "All diesel engines are on board fall in the category of Internal Combustion Engine (ICE).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 519,
+    "question": "Compression Ignition Engines also known as Diesel Engines",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 520,
+    "question": "An engine is a device that converts heat energy into Electrical energy to perform work.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  }
+]

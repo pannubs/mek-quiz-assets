@@ -1,0 +1,8927 @@
+[
+  {
+    "id": 1,
+    "question": "Select part number 6,8,9 from the following picture",
+    "type": "multi",
+    "options": [
+      "spindle",
+      "Disk (valve)",
+      "back seat",
+      "Flange body",
+      "cover",
+      "volute casing",
+      "Body seat ring"
+    ],
+    "answers": [
+      0,
+      1,
+      6
+    ],
+    "images": [
+      "images/q_1_1.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Select part number 2,4,8,10 from the following picture",
+    "type": "multi",
+    "options": [
+      "bonnet",
+      "valve seat",
+      "yoke bush",
+      "valve stem spindle",
+      "hand wheel",
+      "stuffing box",
+      "valve casing"
+    ],
+    "answers": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_2_1.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Select part number 1,4,5,8 from the following picture",
+    "type": "multi",
+    "options": [
+      "hand wheel",
+      "yoke",
+      "bonnet (cover)",
+      "body",
+      "gland packing",
+      "weld disk (valve)"
+    ],
+    "answers": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_3_1.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Select part number 5,3,6,1 from the following picture",
+    "type": "multi",
+    "options": [
+      "hinge pin",
+      "cover gasket",
+      "body",
+      "cover nuts",
+      "guide caste",
+      "disk"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_4_1.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Select part number 10,8,6,4 from the following picture",
+    "type": "multi",
+    "options": [
+      "casing",
+      "discharge",
+      "wearing",
+      "coupling",
+      "foundation",
+      "impeller"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_5_1.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Select part number 9,6,1,5 from the following picture",
+    "type": "multi",
+    "options": [
+      "horizontal shaft",
+      "motor",
+      "frame",
+      "spiral gear",
+      "bowl"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_6_1.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Select part number 8,11,9,3 from the following picture",
+    "type": "multi",
+    "options": [
+      "column",
+      "motor",
+      "drill",
+      "belt",
+      "table clamp",
+      "spindle"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_7_1.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Identify the picture given below",
+    "type": "single",
+    "options": [
+      "four way cock",
+      "butterfly valve",
+      "three way cock",
+      "solenoid valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_8_1.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "five way cock",
+      "two way cock",
+      "four way cock",
+      "three way cock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_365_1.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "ball valve",
+      "ball type check valve",
+      "check valve",
+      "quick closing valve"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_10_1.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "oil measures",
+      "grease gun",
+      "grease",
+      "oil can"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_11_1.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "oil filter",
+      "grease gun",
+      "oil can",
+      "oil measures"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_12_1.webp"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "can",
+      "oil can",
+      "grease gun",
+      "oil"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_13_1.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "soft packing",
+      "rubber packing",
+      "thermal materials",
+      "felt"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_14_1.webp"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "pitch gauge",
+      "feeler gauge",
+      "measuring tape",
+      "poker gauge"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_15_1.webp"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "multimeter",
+      "Ammeter",
+      "clamp meter",
+      "voltmeter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_16_1.webp"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "multimeter",
+      "clamp meter",
+      "megger",
+      "voltmeter"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_17_1.webp"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "fire alarm",
+      "frequency meter",
+      "megger",
+      "multimeter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_18_1.webp"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Digital multimeter",
+      "clamp meter",
+      "Megger",
+      "voltmeter"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_19_1.webp"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Megger",
+      "Digital multimeter",
+      "clamp meter",
+      "frequency meter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_20_1.webp"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Digital multimeter",
+      "clamp meter",
+      "Megger",
+      "frequency meter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_21_1.webp"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "three core wire",
+      "two core wire",
+      "four core wire",
+      "multi core wire",
+      "single core"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_22_1.webp"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Hole punch",
+      "center punch",
+      "Tester",
+      "scriber"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_23_1.webp"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Grinding machine",
+      "Portable drilling machine",
+      "Drilling machine",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_24_1.webp"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "valve",
+      "portable grinding machine",
+      "Drilling machine",
+      "Fixed Grinding machine"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_25_1.webp"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "printer",
+      "tv",
+      "monitor",
+      "cpu"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_26_1.webp"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "mouse",
+      "monitor",
+      "keyboard",
+      "laptop"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_27_1.webp"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Select part number 7,20,6,5 from the following picture",
+    "type": "multi",
+    "options": [
+      "Drive plate",
+      "Tool post",
+      "Hand wheel",
+      "Live Centre",
+      "Spindle sleeve",
+      "Compound rest"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_28_1.webp"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "wrong answer",
+      "pipe vice",
+      "Drill Vice",
+      "bench vice"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_29_1.webp"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "B clamp",
+      "G clamp",
+      "L clamp",
+      "hacksaw"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_30_1.webp"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Holder",
+      "Earth clamp",
+      "Electrode dryer",
+      "Cable"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_31_1.webp"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "lathe machine",
+      "drilling machine",
+      "Grinding machine",
+      "Welding Transformer"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_32_1.webp"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "flash arrestor",
+      "flash back arrestor",
+      "connecter",
+      "Nipple"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_33_1.webp"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Measuring tape",
+      "Sounding rod",
+      "Level gauge",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_34_1.webp"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "remote level indicators",
+      "sounding rod",
+      "Sounding Tape",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_35_1.webp"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "portable foam extinguisher",
+      "Non- portable foam type Extinguisher",
+      "Semi- portable foam type Extinguisher",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_36_1.webp"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Co2",
+      "water type",
+      "Non- Portable Dry powder",
+      "Portable Dry powder"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_37_1.webp"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "smoke detector",
+      "nozzle",
+      "Foam Monitor",
+      "Extinguisher"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_38_1.webp"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "blow lamp",
+      "grease gun",
+      "grease pump",
+      "none of above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_39_1.webp"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Co2 Alarm",
+      "smoke detector",
+      "Fire Detector",
+      "Flame detector"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_40_1.webp"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Respirator",
+      "Filter",
+      "Cover",
+      "Filter respirator"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_41_1.webp"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Needle gun",
+      "Pneumatic gun",
+      "Hand gun",
+      "Spray gun"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_42_1.webp"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Filter guard",
+      "Dust respirator",
+      "Filter",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_43_1.webp"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_44_1.webp"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_45_1.webp"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_46_1.webp"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_47_1.webp"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Skinning",
+      "Peeling",
+      "Sagging",
+      "Wrinkling"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_48_1.webp"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Skinning",
+      "Peeling",
+      "Sagging",
+      "Wrinkling"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_49_1.webp"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Formation of skin over the paint is known as",
+    "type": "single",
+    "options": [
+      "Wrinkling",
+      "Skinning",
+      "Dulling",
+      "Slow drying"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 51,
+    "question": "White paint turn in to cream colour is called",
+    "type": "single",
+    "options": [
+      "Wrinkling",
+      "Skinning",
+      "Dulling",
+      "Yellowing"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 52,
+    "question": "Common spraying defects in spray painting",
+    "type": "single",
+    "options": [
+      "Orange peel",
+      "Pinholes",
+      "Blushing",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 53,
+    "question": "The purpose of painting is to provide",
+    "type": "single",
+    "options": [
+      "Airtight/watertight coating",
+      "Prevent Rusting",
+      "Prevent Corroding",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 54,
+    "question": "Primer provide a good base for the",
+    "type": "single",
+    "options": [
+      "finish coat of paint",
+      "Undercoat",
+      "steel",
+      "Surface"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 55,
+    "question": "Boot topping paint is applied to the shipside in the region of the",
+    "type": "single",
+    "options": [
+      "Hull",
+      "Weather deck",
+      "Engine room",
+      "Water line"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 56,
+    "question": "First coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 57,
+    "question": "An intermediate coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 58,
+    "question": "Last coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 59,
+    "question": "Thinner provide",
+    "type": "single",
+    "options": [
+      "Reduce consistency",
+      "Increase penetration",
+      "Reduce gloss",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 60,
+    "question": "Red lead and Zinc chromate are the two common type of",
+    "type": "single",
+    "options": [
+      "Paints",
+      "Thinners",
+      "Primers",
+      "All of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 61,
+    "question": "What is HAVS",
+    "type": "single",
+    "options": [
+      "Hand aimed vibration syndrome",
+      "Hand arm vibration syndrome",
+      "Head arm vertical syndrome",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 62,
+    "question": "The common work done in the dry dock",
+    "type": "single",
+    "options": [
+      "Checking and removel of anodes",
+      "Cleaning of sea chests and strom valves",
+      "Inspection of rudder and propeller",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 63,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "51 bar",
+      "50 psi",
+      "50 bar",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_63_1.webp"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "51 bar",
+      "3.4 psi",
+      "50 bar",
+      "3.4 bar"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_63_1.webp"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "4800 bar",
+      "4800 psi",
+      "330 psi",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_65_1.webp"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Identify the picture",
+    "type": "single",
+    "options": [
+      "pressure regulator",
+      "Pressure gauge",
+      "Pressure regulator with pressure gauge",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_66_1.webp"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "bolt",
+      "Bolt and Nut",
+      "Nut",
+      "Lock washer"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_67_1.webp"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "A machinery failure alarm activated in the engine room",
+    "type": "single",
+    "options": [
+      "Due to fire in the engine room",
+      "Automatically on any machinery failure",
+      "Due to collision of the ship",
+      "From steering compartment"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 69,
+    "question": "The type of engine normally used for generators on a ship is ------------------------ --",
+    "type": "single",
+    "options": [
+      "4 Stroke",
+      "Long stroke",
+      "1 stroke",
+      "2 stroke"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 70,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Nail",
+      "Button",
+      "copper pin",
+      "Keys",
+      "paper clip"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_70_1.webp"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "lock Washer",
+      "spring washer",
+      "single thread",
+      "castle"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_71_1.webp"
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "gun",
+      "spray paint",
+      "Special air nozzle",
+      "bearing puller"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_72_1.webp"
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "feeler gages",
+      "pitch gauge",
+      "measuring tape",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_73_1.webp"
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Heat",
+      "Oxygen",
+      "Fire Triangle",
+      "Fule"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_74_1.webp"
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Fuel",
+      "Fire Quadrant",
+      "Chain Reaction",
+      "Oxygen"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_75_1.webp"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Vernier Caliper",
+      "Micrometer",
+      "Dial Guage",
+      "Depth Gauge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_76_1.webp"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "spray",
+      "jet",
+      "shut",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_77_1.webp"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Dip stick",
+      "spark lighter",
+      "gas lighter",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_78_1.webp"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Identify the picture No: 6.7.8.9.10. given",
+    "type": "multi",
+    "options": [
+      "Crank Pin",
+      "Inlet Valve",
+      "Bottom end bearing",
+      "Piston ring",
+      "Piston",
+      "Connecting Rod",
+      "Rocker arm",
+      "Push Rod",
+      "Dip Stick / Oil level gauge"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      5,
+      8
+    ],
+    "images": [
+      "images/q_79_1.webp"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Identify the picture No: 1,2,3,4,5 given",
+    "type": "multi",
+    "options": [
+      "Cylinder head cover",
+      "Inlet Valve",
+      "Push Rod",
+      "Piston",
+      "Connecting Rod",
+      "Piston Ring",
+      "Rocker arm",
+      "Crank Pin"
+    ],
+    "answers": [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_79_1.webp"
+    ]
+  },
+  {
+    "id": 81,
+    "question": "The Given picture is of a :",
+    "type": "single",
+    "options": [
+      "Pyrometer",
+      "Level Gauge",
+      "Scoop Thermometer",
+      "Sight Glass"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_81_1.webp"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Identify Lathe Tools 6,7,8 & 9 from the following diagram",
+    "type": "multi",
+    "options": [
+      "Round Nose Turning",
+      "Grooving",
+      "Threading Acme",
+      "Right Hand Roughing",
+      "Left Hand Facing",
+      "Right Hand Facing",
+      "Right Hand Finishing",
+      "Threading"
+    ],
+    "answers": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "images": [
+      "images/q_82_1.webp"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Identify the item in the following picture:",
+    "type": "single",
+    "options": [
+      "Mechanical Form Type Extinguisher",
+      "Dry Powder Type Extinguisher",
+      "CO2 Extinguisher",
+      "Form Type Extinguisher"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_83_1.webp"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Identify the machinery in the following picture:",
+    "type": "single",
+    "options": [
+      "Cargo Oil pump turbine",
+      "Air Compressor",
+      "Ballast pump",
+      "Auxiliary Engine"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_84_1.webp"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Cylinder head platform",
+      "Engine room",
+      "Pipe Tunnels",
+      "Engine control room"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_85_1.webp"
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Emergency Escape",
+      "Platform",
+      "Crankcase",
+      "Soot Blowing"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_86_1.webp"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Cotter Pin",
+      "Bolt",
+      "Square Head Bolt",
+      "Hexagon Head Bolt"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_87_1.webp"
+    ]
+  },
+  {
+    "id": 88,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Cotter Pin",
+      "Bolt",
+      "Square Head Bolt",
+      "Hexagon Head Bolt"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_87_1.webp"
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Left",
+      "Right",
+      "Forward",
+      "Reverse"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_89_1.webp"
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Thickness",
+      "Length",
+      "Diameter",
+      "Thread"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_90_1.webp"
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Washer",
+      "Plain washer",
+      "Toothed Lock washer",
+      "Spring washer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_91_1.webp"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "Identify the thread from Picture A",
+    "type": "single",
+    "options": [
+      "Pitch",
+      "Fine",
+      "Coarse",
+      "Rough"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_92_1.webp"
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Identify the thread from Picture B",
+    "type": "single",
+    "options": [
+      "Pitch",
+      "Fine",
+      "Coarse",
+      "Rough"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_92_1.webp"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Nut",
+      "Bolt",
+      "Fix Nut",
+      "Jam Nut"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_94_1.webp"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Identify the Parts/ Picture C",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "Identify the Parts/ Picture D",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Identify the Nut from the Picture A",
+    "type": "single",
+    "options": [
+      "Castle nut",
+      "Slotted Nut",
+      "Plain Nut",
+      "Flanged Nut"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_100_1.webp"
+    ]
+  },
+  {
+    "id": 101,
+    "question": "Identify the Nut from the Picture B",
+    "type": "single",
+    "options": [
+      "Castle nut",
+      "Slotted Nut",
+      "Plain Nut",
+      "Flanged Nut"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_100_1.webp"
+    ]
+  },
+  {
+    "id": 102,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Cotter pin",
+      "Pin",
+      "Tapper pin",
+      "Straight pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_102_1.webp"
+    ]
+  },
+  {
+    "id": 103,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Spring locking pin",
+      "Slotted pin",
+      "Split Pin",
+      "Cotter pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_103_1.webp"
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Identify the tool ?",
+    "type": "single",
+    "options": [
+      "Nose Pliers",
+      "Snap ring",
+      "Bend pliers",
+      "Cotter pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_104_1.webp"
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Identify the part ?",
+    "type": "single",
+    "options": [
+      "Nose Plier",
+      "Snap ring",
+      "Bend plier",
+      "Cotter pin"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_104_1.webp"
+    ]
+  },
+  {
+    "id": 106,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Two legged",
+      "Four legged",
+      "Three legged",
+      "Single legged"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_106_1.webp"
+    ]
+  },
+  {
+    "id": 107,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Two legged",
+      "Four legged",
+      "Puller",
+      "Three legged"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_107_1.webp"
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Lock Nut",
+      "Plain Nut",
+      "Hexagon nut",
+      "Castle nut"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_108_1.webp"
+    ]
+  },
+  {
+    "id": 109,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Striking wrench",
+      "Pipe wrench",
+      "Crow foot spanner",
+      "Hammering spanner"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_109_1.webp"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Plain washer",
+      "Spring washer",
+      "Lock washer",
+      "Snap ring"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_110_1.webp"
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Lock washer",
+      "Spring washer",
+      "Plain washer",
+      "Plate washer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_111_1.webp"
+    ]
+  },
+  {
+    "id": 112,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 114,
+    "question": "Identify the Parts/ Picture D",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 115,
+    "question": "Identify the Parts/ Picture C",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 116,
+    "question": "Identify the Action from the Picture",
+    "type": "single",
+    "options": [
+      "Drilling",
+      "Reaming",
+      "Stud removel",
+      "Hole making"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Identify the Picture A",
+    "type": "single",
+    "options": [
+      "Drill",
+      "Remer",
+      "Stud removel",
+      "Stud extractor"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 118,
+    "question": "Identify the Picture B",
+    "type": "single",
+    "options": [
+      "Drill",
+      "Reamer",
+      "Stud removel",
+      "Stud removing tool"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 119,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Key",
+      "Lock key",
+      "Woodruff key",
+      "Straight slot"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_119_1.webp"
+    ]
+  },
+  {
+    "id": 120,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Piston ring",
+      "Lock ring",
+      "Snap ring",
+      "Lockwire"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_120_1.webp"
+    ]
+  },
+  {
+    "id": 121,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Dowel pin",
+      "Split pin",
+      "Spring pin",
+      "Tapper pin"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_121_1.webp"
+    ]
+  },
+  {
+    "id": 122,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Split pin",
+      "Taper pin",
+      "Dowel pin",
+      "Spring pin"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_122_1.webp"
+    ]
+  },
+  {
+    "id": 123,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Wire",
+      "Lock pin",
+      "Lock wire",
+      "Spring wire"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_123_1.webp"
+    ]
+  },
+  {
+    "id": 124,
+    "question": "The purpose of Fuel Oil in a Diesel engine is to",
+    "type": "single",
+    "options": [
+      "Reduce friction",
+      "Turn turbo charger",
+      "Cause explosion",
+      "Give power"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 125,
+    "question": "What is to be checked on a running Main engine, during watch.",
+    "type": "single",
+    "options": [
+      "Discharge pressure of liquid",
+      "Oil coming out of water side",
+      "Steering angle",
+      "Exhaust temperature"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 126,
+    "question": "Piston in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Rotates in place",
+      "Stays in place",
+      "Oscillates"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 127,
+    "question": "The purpose of Exhaust valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Stop fuel",
+      "Combustion Gases",
+      "Fresh air intake",
+      "Fuel inlet"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 128,
+    "question": "The purpose of \"COMPRESSED AIR\" in a diesel engine is to_________________",
+    "type": "single",
+    "options": [
+      "Start Engine",
+      "Gives Power",
+      "Controls fuel Supply",
+      "Turns turbo Charger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 129,
+    "question": "Turning gear on main engine is provided for",
+    "type": "single",
+    "options": [
+      "Remove exhausts gases from cylinders",
+      "Ensure turning of the propeller",
+      "Releasing parts if jammed",
+      "Turning the engine during overhaul."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 130,
+    "question": "The purpose of Lubricating Oil in a Diesel engine is to ______",
+    "type": "single",
+    "options": [
+      "Gives power",
+      "Reduces friction",
+      "Increases air supply",
+      "Turns turbo charger"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 131,
+    "question": "The purpose of Relief valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Fresh air intake",
+      "Compress air",
+      "Safety",
+      "Fuel inlet"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 132,
+    "question": "Fuel injectors on diesel engines operate at a pressure greater than______________",
+    "type": "single",
+    "options": [
+      "Starting air",
+      "Scavenge",
+      "Compression",
+      "Lubricating Oil"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 133,
+    "question": "Exhaust Gas from a Diesel engine is used to ____________.",
+    "type": "single",
+    "options": [
+      "Increase air supply",
+      "Reduce friction",
+      "Turn turbo charger",
+      "Give power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 134,
+    "question": "Turbo chargers on diesel engine",
+    "type": "single",
+    "options": [
+      "Increases pressure of intake air",
+      "Increases RPM",
+      "Decreases the pressure of intake air",
+      "Acts as fuel charger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 135,
+    "question": "While a diesel engine is operating, one of the important pressures to check is ___",
+    "type": "single",
+    "options": [
+      "Exhaust Gas",
+      "Starting air",
+      "Lubricating oil",
+      "Steam pressure"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 136,
+    "question": "Exhaust valve in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Rotates in place",
+      "Stays in place",
+      "Opens and closes"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 137,
+    "question": "If cooling water pressure is less in a diesel engine, the engine will:",
+    "type": "single",
+    "options": [
+      "Get overheated",
+      "Make more noise",
+      "Cool down too much",
+      "Not start"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 138,
+    "question": "Purpose of fresh water circulation through diesel engine cylinder is to",
+    "type": "single",
+    "options": [
+      "Remove heat of combustion",
+      "Prevent corrosion",
+      "Clean exhaust gases",
+      "Lubricate moving parts"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 139,
+    "question": "Diesel engine bearings will get damaged if supply of ……… is not enough",
+    "type": "single",
+    "options": [
+      "Lubricating Oil",
+      "Fuel",
+      "Air",
+      "Water"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 140,
+    "question": "Connecting rod in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Oscillates",
+      "Rotates in place",
+      "Stays in place"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 141,
+    "question": "Thrust block for main engine is fitted at the",
+    "type": "single",
+    "options": [
+      "Aft side of Engine",
+      "End of the cam shaft",
+      "Tail Shaft",
+      "Forward side of Engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 142,
+    "question": "The purpose of Injector valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Compress air",
+      "Fuel inlet",
+      "Safety",
+      "Fresh air intake"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 143,
+    "question": "The type of Engine normally used for Generators on a ship is____________________",
+    "type": "single",
+    "options": [
+      "4 Stroke",
+      "2 Stroke",
+      "Medium Stroke",
+      "6 Stroke"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 144,
+    "question": "Exhaust Gas Economizer produces",
+    "type": "single",
+    "options": [
+      "Inert gas",
+      "Fresh water",
+      "Steam",
+      "Electricity"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 145,
+    "question": "A Cam shaft on a diesel engine operates_____________",
+    "type": "single",
+    "options": [
+      "Fuel injection pumps",
+      "Fuel valves",
+      "Starting Valve",
+      "Flywheel"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 146,
+    "question": "The purpose of Starting valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Supply Starting air",
+      "Fresh air intake",
+      "Fuel inlet",
+      "Safety"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 147,
+    "question": "Which of the following Item is NOT fitted on the cylinder head of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Exhaust valve",
+      "Turbo charger",
+      "Indicator valve",
+      "Starting valve"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 148,
+    "question": "Which of the following Item is NOT a moving part of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Piston",
+      "Crankcase",
+      "Crankshaft",
+      "Connecting rod"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 149,
+    "question": "Crankshaft in a Diesel engine __________",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Stays in place",
+      "Oscillates",
+      "Rotates in place"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 150,
+    "question": "The purpose of Inlet valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Compress air",
+      "Safety",
+      "Fuel intake",
+      "Fresh air intake"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 151,
+    "question": "Function of crankcase lubricating oil in a diesel engine is to reduce friction between moving parts, cooling the parts and to _________________.",
+    "type": "single",
+    "options": [
+      "Supply power",
+      "Turn the crankshaft",
+      "Improve combustion",
+      "Prevent corrosion"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 152,
+    "question": "For good combustion, the colour of the exhaust from a diesel engine should be",
+    "type": "single",
+    "options": [
+      "Light grey",
+      "Light brown",
+      "Colourless",
+      "Bluish White"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 153,
+    "question": "Function of a crankcase relief door is to:",
+    "type": "single",
+    "options": [
+      "Detect mist inside the crankcase",
+      "Stop the engine",
+      "Reduce the speed of the engine",
+      "Release excess pressure from crankcase"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 154,
+    "question": "A 'machinery failure Alarm' in the engine room is activated:",
+    "type": "single",
+    "options": [
+      "Due to collision of the ship",
+      "From the bridge",
+      "Automatically on machinery failure",
+      "Due to a fire in the engine room"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 155,
+    "question": "When starting engine on diesel oil, before injection the oil is heated",
+    "type": "single",
+    "options": [
+      "Only if necessary in cold climate",
+      "To same temp as heavy oil",
+      "By mixing with steam",
+      "By passing through the purifier"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 156,
+    "question": "Exhaust gases from the main engine go to the atmosphere through ________",
+    "type": "single",
+    "options": [
+      "Oil fired boiler",
+      "Inert gas generator",
+      "Exhaust gas boiler",
+      "Exhaust fan"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 157,
+    "question": "Function of a cylinder head relief valve is to",
+    "type": "single",
+    "options": [
+      "Stop the engine",
+      "Prevent crankcase explosion",
+      "Reduce the speed of the engine",
+      "Release excessive pressure"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 158,
+    "question": "Speed of a diesel engine is adjusted by changing the supply of",
+    "type": "single",
+    "options": [
+      "Lubricating Oil",
+      "Fuel",
+      "Water",
+      "Air"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 159,
+    "question": "Before starting a generator engine, LO hand pump should be operated to",
+    "type": "single",
+    "options": [
+      "Supply lubricating oil to moving parts",
+      "Warm up the engine",
+      "Turn the engine",
+      "Check the level of the tank"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 160,
+    "question": "The purpose of Cooling Water in a Diesel engine is to _",
+    "type": "single",
+    "options": [
+      "Reduces friction",
+      "Turns turbo charger",
+      "Removes heat",
+      "Gives power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 161,
+    "question": "Which of the following is bottom most part of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Exhaust valve",
+      "Connecting Rod",
+      "Turbo charger",
+      "Piston"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 162,
+    "question": "What Maintenance task should be carried out on Diesel Generator Engine?",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Cleaning, varnishing, baking and insulation check"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 163,
+    "question": "The lower most ring on a diesel engine piston is called",
+    "type": "single",
+    "options": [
+      "Oil scraper ring",
+      "Split ring",
+      "Compression ring",
+      "Pressure ring"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 164,
+    "question": "Cylinder Head in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Stays in place",
+      "Oscillates",
+      "Moves up and down",
+      "Rotates in place"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 165,
+    "question": "Main Fire Pump is located",
+    "type": "single",
+    "options": [
+      "In the Steering flat",
+      "At the fire station",
+      "In the Engine Room",
+      "On main deck"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 166,
+    "question": "Air starting valve in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Oscillates",
+      "Moves up and down",
+      "Moves from side to side",
+      "Opens only at engine starting"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 167,
+    "question": "Generator engine on board ships is started using",
+    "type": "single",
+    "options": [
+      "Hydraulic Oil Motors / Pressure",
+      "Compressed air",
+      "Air compressor",
+      "Turbo generator"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 168,
+    "question": "An engine is a device that converts?",
+    "type": "single",
+    "options": [
+      "Heat energy to mechanical energy",
+      "Electrical energy to mechanical energy",
+      "Kinetic energy to heat energy",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 169,
+    "question": "In a diesel engine the controlled explosion take place before the end of ______ stroke?",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Exhaust",
+      "Compression",
+      "Power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 170,
+    "question": "Fuel Injector most related to?",
+    "type": "single",
+    "options": [
+      "Exhaust gas",
+      "Starting air",
+      "Fuel injection pump",
+      "Fuel feed pump"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 171,
+    "question": "Turbo alternator is a generator",
+    "type": "single",
+    "options": [
+      "Operated on fuel driven by auxiliary engine",
+      "Operated on steam produced from waste heat of main engine exhaust gases",
+      "Operated by Main Engine by means of gears and couplings on the main propulsion shaft",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 172,
+    "question": "One stroke equals to piston movement?",
+    "type": "single",
+    "options": [
+      "90 degree",
+      "120 degree",
+      "180 degree",
+      "270 degree"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 173,
+    "question": "Expansion tank provided in the",
+    "type": "single",
+    "options": [
+      "Jacket cooling water system",
+      "Fuel oil system",
+      "Lubricating oil system",
+      "Propulsion system"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 174,
+    "question": "What is the use of expansion tank?",
+    "type": "single",
+    "options": [
+      "To charge the loss of water/coolant",
+      "Make up the loss of water/coolant",
+      "Give place for expansion of water/coolant",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 175,
+    "question": "What you understand by scavenging?",
+    "type": "single",
+    "options": [
+      "Removal of waste gas by fresh charge",
+      "Removal of Charge air through air intake",
+      "Supply of fuel in combustion chamber",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 176,
+    "question": "Where fuel burned inside the engine?",
+    "type": "single",
+    "options": [
+      "Combustion chamber",
+      "BDC",
+      "Crank case",
+      "Cylinder head."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 177,
+    "question": "Identify the safety device fitted on main engine?",
+    "type": "single",
+    "options": [
+      "Oil mist detector",
+      "Over speed trip",
+      "Crankcase relief valve",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 178,
+    "question": "Identify the parts of cylinder head of an engine?",
+    "type": "single",
+    "options": [
+      "Cam shaft",
+      "Crank shaft",
+      "Gudgeon pin",
+      "None of the above."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 179,
+    "question": "The main engine lubricating oil pressure shows in?",
+    "type": "single",
+    "options": [
+      "Thermometer",
+      "Compound gauge",
+      "Pressure gauge",
+      "Vacuum gauge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 180,
+    "question": "Turbo-charger bearing lubrication",
+    "type": "single",
+    "options": [
+      "Have their own sump on blower and turbine side",
+      "Sump is in different location",
+      "Separate lubrication system",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 181,
+    "question": "In a diesel engine, in which stroke fuel and air mixture burn and expand",
+    "type": "single",
+    "options": [
+      "Compression",
+      "Power",
+      "Exhaust",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 182,
+    "question": "Auxiliary engine cannot be used for?",
+    "type": "single",
+    "options": [
+      "Power Generation",
+      "Driving Cargo pump",
+      "Driving Large compressor",
+      "Shaft generators"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 183,
+    "question": "Main engine cannot be used for?",
+    "type": "single",
+    "options": [
+      "Shaft generators",
+      "Driving propellers",
+      "Turbo generators",
+      "Main propeller shaft"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 184,
+    "question": ".Fuel is injected",
+    "type": "single",
+    "options": [
+      "Just before TDC in compression stroke",
+      "When piston reached TDC in Power stroke",
+      "When both intake valve and exhaust valve closed",
+      "All of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 185,
+    "question": "The Main Engine lubricating oil system has?",
+    "type": "single",
+    "options": [
+      "Gear driven pump",
+      "Duplex Filter",
+      "Oil Cooler",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 186,
+    "question": "The Main engine Fuel Supply system has?",
+    "type": "single",
+    "options": [
+      "Fuel Oil supply tank",
+      "Fuel heater",
+      "Diesel Oil service tank",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 187,
+    "question": "Scavenging in diesel engine means",
+    "type": "single",
+    "options": [
+      "Fresh air entering and removing of combustion products",
+      "Supply more pressure to get more power",
+      "Supply fuel and get power",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 188,
+    "question": "Why water is most preferred cooling medium for engine cooling system as compared to air and oil?",
+    "type": "single",
+    "options": [
+      "Low specific heat per unit volume of fluid",
+      "Higher specific heat per unit volume of fluid",
+      "Higher unit volume per specific heat of fluid",
+      "None of the above."
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 189,
+    "question": "Why it is essential to maintain temperature within the operating range for machinery?",
+    "type": "single",
+    "options": [
+      "Prevent undue expansion",
+      "Reduce friction",
+      "Maintain efficiency",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 190,
+    "question": "Reducing friction between moving parts in contact, cooling, cleaning and protecting components against corrosion are the basic function of?",
+    "type": "single",
+    "options": [
+      "Freshwater system",
+      "Sea water system",
+      "Lubricating oil system",
+      "Fuel oil system"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 191,
+    "question": "Which is acting as an insulating film between cylinder wall and hot gases?",
+    "type": "single",
+    "options": [
+      "Cam shaft lubrication",
+      "Gear lubrication",
+      "Crankcase lubrication",
+      "Cylinder lubrication"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 192,
+    "question": "The function of main engine CAM shaft is to operate?",
+    "type": "single",
+    "options": [
+      "Fuel injection pump",
+      "Exhaust valve",
+      "Air starting distributer /Pilot air valve",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 193,
+    "question": "The main engine cylinder lubrication",
+    "type": "single",
+    "options": [
+      "Reduce friction between piston ring and liner",
+      "Neutralizes acidic condition from combustion products",
+      "Act as insulating film between cylinder and hot gases",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 194,
+    "question": "Function of Seawater system in main engine is?",
+    "type": "single",
+    "options": [
+      "Cool charge air before enter cylinder",
+      "Cool J/W in Jacket water cooler",
+      "Cool Lubricating oil in Lub oil cooler",
+      "All of the above."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 195,
+    "question": "The fuel supplied to engine needs to be clean and at appropriate viscosity & pressure to achieve?",
+    "type": "single",
+    "options": [
+      "Mixing and burning",
+      "Atomization and Penetration",
+      "Increase density and quantity",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 196,
+    "question": "Crankcase relief doors to limit damage in case of",
+    "type": "single",
+    "options": [
+      "Crankcase explosions",
+      "Staring air line explosion",
+      "Scavenge fire",
+      "Cylinder head overpressure"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 197,
+    "question": "The function of the Air charging system is supply?",
+    "type": "single",
+    "options": [
+      "Air to crank case",
+      "Air to cylinders",
+      "Air to J/W cooler",
+      "Air to turbocharger"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 198,
+    "question": "To drive camshaft in relation to crankshaft ___________ used",
+    "type": "multi",
+    "options": [
+      "Gear drive",
+      "Chain Drive",
+      "No drive",
+      "Hydraulic drive"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 199,
+    "question": "Learning becomes permanent only by:",
+    "type": "single",
+    "options": [
+      "Practice",
+      "Reading",
+      "Use of Senses",
+      "Asking Q. s"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 200,
+    "question": "What is important for studying?",
+    "type": "single",
+    "options": [
+      "Good teacher",
+      "Proper techniques for studying",
+      "Reading speed",
+      "Self - Discipline"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 201,
+    "question": "On the day of exam, one should reach the exam center______ before exam",
+    "type": "single",
+    "options": [
+      "30 minutes",
+      "15 minutes",
+      "5 minutes",
+      "1 hour"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 202,
+    "question": "Before starting writing in the exam, one should",
+    "type": "single",
+    "options": [
+      "Read the instructions properly",
+      "Just start writing",
+      "Ask Q. to invigilator",
+      "Write the name and roll no. in answer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 203,
+    "question": "K-S-A-V stands for",
+    "type": "single",
+    "options": [
+      "Knowledge, Skills, Attitude, Values",
+      "Knowledge, Style, Attitude, Values",
+      "Knowledge, Skills, Aptitude, Values",
+      "Knowledge, Seamanship, Altitude, Values"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 204,
+    "question": "While studying for examination, one should",
+    "type": "single",
+    "options": [
+      "Highlight the main points in the Book",
+      "Read very carefully",
+      "Try to understand the matter",
+      "Memories everything"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 205,
+    "question": "Skill is an ability gained by",
+    "type": "single",
+    "options": [
+      "Practicing or learning",
+      "Responding well",
+      "Dominating",
+      "Cooperating with others"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 206,
+    "question": "The ability to learn by practice is called",
+    "type": "single",
+    "options": [
+      "Skill",
+      "Knowledge",
+      "Attitude",
+      "Values"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 207,
+    "question": "Non- Verbal modes of communication are",
+    "type": "single",
+    "options": [
+      "Symbols",
+      "Words",
+      "Channel",
+      "Speech"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 208,
+    "question": "One of the most important practice while talking to a person is to",
+    "type": "single",
+    "options": [
+      "Maintain eye contact",
+      "Stand very close to the person",
+      "Hold hands",
+      "Speak politely"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 209,
+    "question": "We communicate to",
+    "type": "single",
+    "options": [
+      "Receive information",
+      "Send and receive information",
+      "Send information",
+      "Please others"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 210,
+    "question": "One of the internal barriers to communication is",
+    "type": "single",
+    "options": [
+      "Ego",
+      "Noise",
+      "Time",
+      "Distraction"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 211,
+    "question": "Barriers to communication",
+    "type": "single",
+    "options": [
+      "Create problems in communication",
+      "Make the communication better",
+      "Do not influence communication",
+      "Are essential for communication"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 212,
+    "question": "Sending information is the opposite of",
+    "type": "single",
+    "options": [
+      "Action",
+      "Transmitting information",
+      "Receiving information",
+      "Encoding message"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 213,
+    "question": "Communication can be done",
+    "type": "single",
+    "options": [
+      "Verbally",
+      "Non Verbally",
+      "Both verbally and non- verbally",
+      "By self - expression"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 214,
+    "question": "Showing anger through facial expressions is an example of",
+    "type": "single",
+    "options": [
+      "Verbal Communication",
+      "Non – Verbal Communication",
+      "Mode of communication",
+      "Receiving communication"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 215,
+    "question": "Telephone is an example of",
+    "type": "single",
+    "options": [
+      "Sender",
+      "Channel of communication",
+      "Receiver",
+      "Barrier in communication"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 216,
+    "question": "Who is more important in communication process?",
+    "type": "single",
+    "options": [
+      "Sender",
+      "Receiver",
+      "People",
+      "Self"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 217,
+    "question": "Which of the following is NOT a communication skill?",
+    "type": "single",
+    "options": [
+      "Writing",
+      "Teaming",
+      "Reading",
+      "Speaking"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 218,
+    "question": "To \"manage\" means to deal with",
+    "type": "single",
+    "options": [
+      "Situations properly",
+      "Situations",
+      "Bad situations",
+      "All situations happily"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 219,
+    "question": "While doing work, priority should be to",
+    "type": "single",
+    "options": [
+      "Most urgent work",
+      "Most important and urgent work",
+      "Most important work",
+      "Needs of others"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 220,
+    "question": "Stress is a _________ strain",
+    "type": "single",
+    "options": [
+      "Physical",
+      "Emotional",
+      "Mental",
+      "Social"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 221,
+    "question": "The PHYSICAL symptom of stress is",
+    "type": "single",
+    "options": [
+      "Tension",
+      "Sweating hands",
+      "Trouble sleeping",
+      "Inability to concentrate"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 222,
+    "question": "If stressed with some work, one should",
+    "type": "single",
+    "options": [
+      "Give up",
+      "Leave it for some time",
+      "Keep doing it till it is complete",
+      "Tell someone else to do it"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 223,
+    "question": "In a team, to achieve a goal is the responsibility of",
+    "type": "single",
+    "options": [
+      "An individual",
+      "The leader",
+      "All team members",
+      "Management"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 224,
+    "question": "Which of the following is required for success of a project?",
+    "type": "single",
+    "options": [
+      "Personal gain",
+      "Politics",
+      "Lots of money",
+      "Purpose and Goal"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 225,
+    "question": "Which of the following is a NOT a quality of a good leader:",
+    "type": "single",
+    "options": [
+      "Dedication",
+      "Inspiring",
+      "Demanding",
+      "Forward looking"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 226,
+    "question": "Which of the following is unethical? Being:",
+    "type": "single",
+    "options": [
+      "Honest",
+      "Cooperative",
+      "Arrogant",
+      "Punctual"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 227,
+    "question": "Being ethical is important for",
+    "type": "single",
+    "options": [
+      "Office life",
+      "Personal life",
+      "Both office and personal life",
+      "Avoiding conflict"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 228,
+    "question": "For good relationship with others:",
+    "type": "single",
+    "options": [
+      "The two most important words: Thank you",
+      "The one most important word: You",
+      "The least important word: We",
+      "The best words are: You are wrong."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 229,
+    "question": "CPU stands for",
+    "type": "single",
+    "options": [
+      "Central processing unit",
+      "Central process unit",
+      "Computer processing unit",
+      "Computer program unit"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 230,
+    "question": "Which of the following works like a brain of a computer",
+    "type": "single",
+    "options": [
+      "Key Board",
+      "Monitor",
+      "CPU",
+      "Optical Mouse"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 231,
+    "question": "Printer is a",
+    "type": "single",
+    "options": [
+      "Peripheral",
+      "CD-ROM Drive",
+      "Monitor",
+      "Memory"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 232,
+    "question": "Identify the type of ship",
+    "type": "single",
+    "options": [
+      "Crude oil tanker",
+      "RO ship",
+      "Passenger ship",
+      "Bulk carrier"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_232_1.webp"
+    ]
+  },
+  {
+    "id": 233,
+    "question": "CPU is __________________________",
+    "type": "single",
+    "options": [
+      "Used to point objects on the monitor",
+      "Data can be written and rewritten on the CD",
+      "Like a type-writer ; communicates with computer",
+      "The brain of the computer"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 234,
+    "question": "Keyboard is like a TV",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 235,
+    "question": "Non Verbal communication is speaking out aloud",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 236,
+    "question": "Lack of confidence is an Internal barrier to communication.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 237,
+    "question": "Self expression is NOT the need for communication",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 238,
+    "question": "Verbal communication means Speaking",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 239,
+    "question": "Select the duties of a Deck rating",
+    "type": "single",
+    "options": [
+      "General upkeep an cleaning of deck area, holds and tanks",
+      "Monitor engine, machinery and equipment indicators and report abnormalities to ship engineer officer on watch",
+      "Keep lookout on bridge, gangway and security watch",
+      "Steer ship under the direction of the officer on watch",
+      "Lubricate moving parts of engines, machinery and equipments."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 240,
+    "question": "Freeboard is measured on the shipside, as the vertical distance between the main Deck and waterline",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 241,
+    "question": "Air eductor is an electric storage battery",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 242,
+    "question": "Match the term \"VERBAL COMMUNICATION\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Speaking",
+      "Noise",
+      "Computer",
+      "Facial Expression"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 243,
+    "question": "Match the term \"NON-VERBAL COMMUNICATION\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Lack of confidence",
+      "Noise",
+      "Computer",
+      "Facial Expression"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 244,
+    "question": "Match the term \"EXTERNAL BARRIER\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Lack of confidence",
+      "Noise",
+      "Computer",
+      "Facial Expression"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 245,
+    "question": "Match the term \"MODE OF COMMUNICATION\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Receiver",
+      "Noise",
+      "Computer",
+      "Speaker"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 246,
+    "question": "Match the term \"INTERNAL BARRIER\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Lack of confidence",
+      "Noise",
+      "Self-Expression",
+      "Facial Expression"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 247,
+    "question": "Match the term \"NEED FOR COMMUNICATION\" with the most suitable answer given below",
+    "type": "single",
+    "options": [
+      "Feedback",
+      "Noise",
+      "Self-Expression",
+      "Facial Expression"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 248,
+    "question": "When you use a computer, What do you mean by the term \"CPU\"?",
+    "type": "single",
+    "options": [
+      "The brain of the computer",
+      "Used to point objects on the monitor",
+      "Peripheral to the computer",
+      "Data can be written and rewritten on the CD"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 249,
+    "question": "When you use a computer, What do you mean by the term \"CD-ROM DRIVE\"?",
+    "type": "single",
+    "options": [
+      "Sending Messages",
+      "Peripheral to the computer",
+      "Used to point objects on the monitor",
+      "Data can be written and rewritten on the CD"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 250,
+    "question": "When you use a computer, What do you mean by the term \"KEYBOARD\" ?",
+    "type": "single",
+    "options": [
+      "Like a type-writer ;communicates with computer",
+      "Peripheral to the computer",
+      "Used to point objects on the monitor",
+      "Data can be written and rewritten on the CD"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 251,
+    "question": "When you use a computer, What do you mean by the term \"MOUSE\" ?",
+    "type": "single",
+    "options": [
+      "Getting Music",
+      "The brain of the computer",
+      "Used to point objects on the monitor",
+      "Data can be written and rewritten on the CD"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 252,
+    "question": "When you use a computer, What do you mean by the term \"PRINTER\" ?",
+    "type": "single",
+    "options": [
+      "Like a T.V.",
+      "Peripheral to the computer",
+      "Like a type-writer ;communicates with computer",
+      "Getting Music"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 253,
+    "question": "When you use a computer, What do you mean by the term \"MONITOR\" ?",
+    "type": "single",
+    "options": [
+      "Like a T.V.",
+      "Peripheral to the computer",
+      "Like a type-writer; communicates with computer",
+      "The brain of the computer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 254,
+    "question": "When you use a computer, What do you mean by the term \"SAVE\"?",
+    "type": "single",
+    "options": [
+      "Zoom in and Zoom out",
+      "Undoes previous actions",
+      "Quick save files",
+      "Opens a new word document"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 255,
+    "question": "When you use a computer, What do you mean by the term \"ZOOM\"?",
+    "type": "single",
+    "options": [
+      "Zoom in and Zoom out",
+      "Cuts files into the clip-board",
+      "Writes numbered bullets",
+      "Opens a new word document"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 256,
+    "question": "When you use a computer, What do you mean by the term \"UNDO\"?",
+    "type": "single",
+    "options": [
+      "Shows a preview of files before they print",
+      "Undoes previous actions",
+      "Quick save files",
+      "Opens a new word document"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 257,
+    "question": "When you use a computer, What do you mean by the term \"CUT\"?",
+    "type": "single",
+    "options": [
+      "Cuts files into the clip-board",
+      "Undoes previous actions",
+      "Quick save files",
+      "Opens a new word document"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 258,
+    "question": "When you use a computer, What do you mean by the term \"NUMBERING\"?",
+    "type": "single",
+    "options": [
+      "Zoom in and Zoom out",
+      "Undoes previous actions",
+      "Writes numbered bullets",
+      "Opens a new word document"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 259,
+    "question": "When you use a computer, What do you mean by the term \"REDO\"?",
+    "type": "single",
+    "options": [
+      "Zoom in and Zoom out",
+      "Undoes previous actions",
+      "Quick save files",
+      "Redoes previous actions"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 260,
+    "question": "When you use a word file in a computer What do you mean by the term \"NEW\" ?",
+    "type": "single",
+    "options": [
+      "Spelling and grammer check",
+      "Open a new word document",
+      "Opens an existing file",
+      "Writes numbered bullets"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 261,
+    "question": "When you use a word file in a computer What do you mean by the term \"OPEN\"",
+    "type": "single",
+    "options": [
+      "Spelling and grammer check",
+      "Changes the color of the text",
+      "Opens an existing file",
+      "Writes numbered bullets"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 262,
+    "question": "When you use a word file in a computer What do you mean by the term \"BOLD\" ?",
+    "type": "single",
+    "options": [
+      "Changes the Type into",
+      "Changes the color of the text",
+      "Opens an existing file",
+      "Writes numbered bullets"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 263,
+    "question": "When you use a word file in a computer What do you mean by the term \"PRINT PREVIEW\" ?",
+    "type": "single",
+    "options": [
+      "Paste copied or cut files into the document",
+      "Changes the color of the text",
+      "Open a new word document",
+      "Shows a preview of files before they print"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 264,
+    "question": "When you use a word file in a computer, What do you mean by the term \"SPELL GRAMMER\" ?",
+    "type": "single",
+    "options": [
+      "Spelling and grammer check",
+      "Changes the color of the text",
+      "Opens an existing file",
+      "Writes numbered bullets"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 265,
+    "question": "When you use a word file in a computer What do you mean by the term \"PASTE\" ?",
+    "type": "single",
+    "options": [
+      "Spelling and grammer check",
+      "Paste copied or cut files into the document",
+      "Opens an existing file",
+      "Shows a preview of files before they print"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 266,
+    "question": "Select part number 1 from the following picture",
+    "type": "single",
+    "options": [
+      "Monkey Island",
+      "Fore Mast",
+      "Accommodation",
+      "Hatch Cover"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_266_1.webp"
+    ]
+  },
+  {
+    "id": 267,
+    "question": "Select part number 2 from the following picture.",
+    "type": "single",
+    "options": [
+      "Cargo Hatch",
+      "Fore Mast",
+      "Accommodation",
+      "Hatch Cover"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_266_1.webp"
+    ]
+  },
+  {
+    "id": 268,
+    "question": "Select part number 3 from the following picture.",
+    "type": "single",
+    "options": [
+      "Cargo Hatch",
+      "Crane",
+      "Accommodation",
+      "Hatch Cover"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_266_1.webp"
+    ]
+  },
+  {
+    "id": 269,
+    "question": "Identify part number 1 from the following picture.",
+    "type": "single",
+    "options": [
+      "Bow",
+      "Anchor",
+      "Ships Name",
+      "Anchor Chain"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_269_1.webp"
+    ]
+  },
+  {
+    "id": 270,
+    "question": "Identify part number 2 from the following picture.",
+    "type": "single",
+    "options": [
+      "Anchor Chain",
+      "Fore Mast",
+      "Ships Name",
+      "Windlass"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_269_1.webp"
+    ]
+  },
+  {
+    "id": 271,
+    "question": "Identify part number 3 from the following picture.",
+    "type": "single",
+    "options": [
+      "Ships Name",
+      "Windlass",
+      "Anchor Chain",
+      "Bow"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_269_1.webp"
+    ]
+  },
+  {
+    "id": 272,
+    "question": "What is the most likely course of Accident when working with Sharp tools",
+    "type": "single",
+    "options": [
+      "Head injury",
+      "Cut",
+      "Fall",
+      "Suffocation"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 273,
+    "question": "Identify the safety item in the picture below",
+    "type": "single",
+    "options": [
+      "Disposable gloves",
+      "Disposable boiler suit",
+      "Disposable ear plugs",
+      "Disposable Helmet"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_273_1.webp"
+    ]
+  },
+  {
+    "id": 274,
+    "question": "What is the most likely course of Accident when working on oily surfaces",
+    "type": "single",
+    "options": [
+      "Cuts",
+      "Suffocation",
+      "Slips",
+      "Sprains"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 275,
+    "question": "What is the most likely course of Accident when working under Falling objects",
+    "type": "single",
+    "options": [
+      "Head injury",
+      "Falls",
+      "Burns",
+      "Eyes injury"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 276,
+    "question": "What is the most likely cause of Chemical burns",
+    "type": "single",
+    "options": [
+      "Lack of oxygen",
+      "Too much noise",
+      "Acids and alkalis",
+      "Welding"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 277,
+    "question": "What is the most likely cause of fracture limbs",
+    "type": "single",
+    "options": [
+      "Flying dust",
+      "Fall",
+      "Sharp objects",
+      "Too much noise."
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 278,
+    "question": "Ear Muffs will protect ____________.",
+    "type": "single",
+    "options": [
+      "Ears",
+      "Hands",
+      "Feet",
+      "Eyes"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 279,
+    "question": "Safety Shoes are utilized to protect hands and fingers",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 280,
+    "question": "Identify the safety item in the picture below .",
+    "type": "single",
+    "options": [
+      "Safety Helmet",
+      "Safety Goggles",
+      "Safety shoes",
+      "Safety harness"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_280_1.webp"
+    ]
+  },
+  {
+    "id": 281,
+    "question": "Identify the safety item in the picture below",
+    "type": "single",
+    "options": [
+      "Safety Hand gloves",
+      "Safety boiler suit",
+      "Safety shoes",
+      "Safety Ear defenders"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_281_1.webp"
+    ]
+  },
+  {
+    "id": 282,
+    "question": "Identify the safety item in the picture below",
+    "type": "single",
+    "options": [
+      "Disposable gloves",
+      "Disposable boiler suit",
+      "Disposable ear plugs",
+      "Disposable Helmet"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_273_1.webp"
+    ]
+  },
+  {
+    "id": 283,
+    "question": "What does the safety sticker in the picture below stand for.",
+    "type": "single",
+    "options": [
+      "Directions to Embarkation deck",
+      "Directions to Muster station",
+      "Directions to Fire station",
+      "Directions to Bridge wings"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_283_1.webp"
+    ]
+  },
+  {
+    "id": 284,
+    "question": "The item in the following picture will NOT protect your feet",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_284_1.webp"
+    ]
+  },
+  {
+    "id": 285,
+    "question": "The item in the following picture will Protect your Head",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_285_1.webp"
+    ]
+  },
+  {
+    "id": 286,
+    "question": "You CANNOT use Boiler suit to protect your body from harm.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 287,
+    "question": "Welding can damage your eye sight if NOT DONE with proper protection",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 288,
+    "question": "Enclosed Spaces can kill you by SUFFOCATION, if proper safe working procedures are not followed.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 289,
+    "question": "When a Senior Officer Asks you to perform dangerous task without proper safety measures, You must SAY NO.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 290,
+    "question": "You DO NOT need a HOT WORK PERMIT, before doing Hot Work",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 291,
+    "question": "One can have permanent DAMAGE to EAR if proper ear protection is not used.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 292,
+    "question": "Redness in the EYE can be caused by",
+    "type": "single",
+    "options": [
+      "Fall",
+      "Lack of oxygen",
+      "Flying dust",
+      "Welding"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 293,
+    "question": "Which one of the following are Enclosed spaces (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Cargo Holds and Cargo Tanks",
+      "Bridge wings",
+      "Inert Gas scrubber",
+      "Sewage Tanks",
+      "Engine Room",
+      "Steering gear room."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 294,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Soft Hammer",
+      "Ball Pein Hammer",
+      "Sledge Hammer",
+      "Claw"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_294_1.webp"
+    ]
+  },
+  {
+    "id": 295,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Rubber Mallet",
+      "Sledge hammer",
+      "Soft hammer",
+      "Ball Pein hammer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_295_1.webp"
+    ]
+  },
+  {
+    "id": 296,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ball Pein hammer",
+      "Cross Pein hammer",
+      "Chipping hammer",
+      "Soft hammer"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_296_1.webp"
+    ]
+  },
+  {
+    "id": 297,
+    "question": "Identify the following ITEM",
+    "type": "single",
+    "options": [
+      "Chisels",
+      "Eye Bolt",
+      "Bench Vice",
+      "Lifting tackel"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_297_1.webp"
+    ]
+  },
+  {
+    "id": 298,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "File",
+      "Plier",
+      "Chisel",
+      "Punch"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_298_1.webp"
+    ]
+  },
+  {
+    "id": 299,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ring spanner",
+      "Conventional screw spanner",
+      "Double end open jaw spanner",
+      "Slogging Ring spanner"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_299_1.webp"
+    ]
+  },
+  {
+    "id": 300,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ring spanner",
+      "Conventional screw spanner",
+      "Double end open jaw spanner",
+      "Slogging Ring spanner"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_300_1.webp"
+    ]
+  },
+  {
+    "id": 301,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Sockets.",
+      "Mechanic's pliers",
+      "Straight pipe wrench",
+      "Screw drivers"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_301_1.webp"
+    ]
+  },
+  {
+    "id": 302,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Micrometer",
+      "Steel scale",
+      "Dial gauge",
+      "Vernier calliper"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_302_1.webp"
+    ]
+  },
+  {
+    "id": 303,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Inside caliper",
+      "Jaw",
+      "Outside caliper",
+      "Micrometer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_303_1.webp"
+    ]
+  },
+  {
+    "id": 304,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Dial gauge",
+      "Digital Vernier caliper",
+      "Vernier caliper",
+      "Poker gauge"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_304_1.webp"
+    ]
+  },
+  {
+    "id": 305,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Chain block",
+      "Pull block",
+      "Ratchet chain block",
+      "Swivel block"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_305_1.webp"
+    ]
+  },
+  {
+    "id": 306,
+    "question": "What is the following Tool used for",
+    "type": "single",
+    "options": [
+      "Punching holes in gasket sheet",
+      "Punching holes in 5 mm steel sheet",
+      "Punching holes in machinery",
+      "Punching holes in pipes"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_306_1.webp"
+    ]
+  },
+  {
+    "id": 307,
+    "question": "What will you use the following tool for",
+    "type": "single",
+    "options": [
+      "Lifting heavy parts",
+      "Lifting main engine completely",
+      "For making welds",
+      "For breaking old machinery parts."
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_307_1.webp"
+    ]
+  },
+  {
+    "id": 308,
+    "question": "What is the use of the following tool",
+    "type": "single",
+    "options": [
+      "Surface grinding",
+      "Pipe cutting",
+      "Drilling holes",
+      "For polishing brass parts."
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_308_1.webp"
+    ]
+  },
+  {
+    "id": 309,
+    "question": "You can use the following tool for lifting heavy parts",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_309_1.webp"
+    ]
+  },
+  {
+    "id": 310,
+    "question": "You CANNOT the following tool for Driving screws",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_310_1.webp"
+    ]
+  },
+  {
+    "id": 311,
+    "question": "The following tool is called socket spanner set",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_311_1.webp"
+    ]
+  },
+  {
+    "id": 312,
+    "question": "Which of the following are types of chisels (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Flat",
+      "Diamond point",
+      "Cross cut",
+      "Round nose",
+      "Ball peen",
+      "Half Round"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 313,
+    "question": "Which of the following are --Types of files (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Flat-Bastard",
+      "Second cut",
+      "Fine cut",
+      "Triangular",
+      "Needle",
+      "Open ended",
+      "Cross cut"
+    ],
+    "answers": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ],
+    "images": []
+  },
+  {
+    "id": 314,
+    "question": "What is the name of the following tool",
+    "type": "single",
+    "options": [
+      "Double end open spanner",
+      "Double end offset ring spanner",
+      "Pneumatic spanner",
+      "Straight ring spanner"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_314_1.webp"
+    ]
+  },
+  {
+    "id": 315,
+    "question": "TAP is used to make internal threads inside a drilled hole",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 316,
+    "question": "A DIE can be is used to make threads on a pipe",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 317,
+    "question": "You must wear safety hand gloves and safety goggles while using chipping hammer",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 318,
+    "question": "Identify the following tool",
+    "type": "single",
+    "options": [
+      "Double end open jaw spanner",
+      "Screw spanner",
+      "Crowfoot open end spanner",
+      "Pipe wrench"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_318_1.webp"
+    ]
+  },
+  {
+    "id": 319,
+    "question": "\"Safety Helmet\" is utilized to protect______________",
+    "type": "single",
+    "options": [
+      "Hands",
+      "Head",
+      "Nose & mouth, Face",
+      "Body"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 320,
+    "question": "\"Safety Goggles\" are utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Eyes",
+      "Feet",
+      "Nose & mouth, Face",
+      "Body"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 321,
+    "question": "\"Hand Gloves\" are utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Eyes",
+      "Feet",
+      "Nose & mouth, Face",
+      "Hands"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 322,
+    "question": "Boiler Suit\" is utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Body",
+      "Feet",
+      "Nose & mouth, Face",
+      "Hands"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 323,
+    "question": "What is the most likely cause of \"Cuts\"",
+    "type": "single",
+    "options": [
+      "Flying dust",
+      "Fall",
+      "Sharp objects",
+      "Too much noise."
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 324,
+    "question": "What is the most likely cause of \"Particle in eye\"",
+    "type": "single",
+    "options": [
+      "Flying dust",
+      "Fall",
+      "Sharp objects",
+      "Lack of oxygen"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 325,
+    "question": "What is the most likely cause of \"Suffocation\"",
+    "type": "single",
+    "options": [
+      "Electrical Equipment",
+      "Fall",
+      "Sharp objects",
+      "Lack of oxygen"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 326,
+    "question": "A \"BOLT\" has",
+    "type": "single",
+    "options": [
+      "Double pitch thread",
+      "Thread at both ends",
+      "Threads at one end with a slot at the other end",
+      "Hexagonal head at one end and threads at the other end"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 327,
+    "question": "For lifting a heavy load, you will use",
+    "type": "single",
+    "options": [
+      "Hydraulic Jack",
+      "Chain Block",
+      "Air Cylinder",
+      "Eye bolt"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 328,
+    "question": "A \"STUD\" has",
+    "type": "single",
+    "options": [
+      "Double pitch threads",
+      "Thread at both ends",
+      "Threads at one end with a slot at the other end",
+      "Hexagonal head and thread at the other end"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 329,
+    "question": "Identify the image No 1 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 330,
+    "question": "Identify the image No 2 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "First-aid post",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 331,
+    "question": "Identify the image No 3 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Stretcher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 332,
+    "question": "Identify the image No 4 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 333,
+    "question": "Identify the image No 5 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 334,
+    "question": "What is the meaning of \"SIGN No 1\" in general ?",
+    "type": "single",
+    "options": [
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 335,
+    "question": "What is the meaning of \"SIGN No 2\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 336,
+    "question": "What is the meaning of \"SIGN No 3\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 337,
+    "question": "What is the meaning of \"SIGN No 4\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 338,
+    "question": "What is the meaning of \"SIGN No 5' in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 339,
+    "question": "Your Safety onboard is partly YOUR OWN responsibility.",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 340,
+    "question": "Valves and seats can wear due to erosion, corrosion or due to mechanical damage operation.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 341,
+    "question": "Identify the parts 2,4,8,and 10",
+    "type": "multi",
+    "options": [
+      "Hand wheel",
+      "Valve stem",
+      "Valve cover",
+      "Stuffing box",
+      "Valve disc",
+      "Valve casing",
+      "Valve seat"
+    ],
+    "answers": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_341_1.webp"
+    ]
+  },
+  {
+    "id": 342,
+    "question": "Identify the parts no- 6,7,8 and 9",
+    "type": "multi",
+    "options": [
+      "Guide",
+      "Yoke Bush",
+      "Body seat ring",
+      "Disc",
+      "Bush",
+      "Bonnet Gasket"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_342_1.webp"
+    ]
+  },
+  {
+    "id": 343,
+    "question": "Identify the parts no- 2,5,8 and 9",
+    "type": "multi",
+    "options": [
+      "Guide",
+      "Yoke Bush",
+      "valve Stem",
+      "Gland packing",
+      "Disc",
+      "Body seat ring"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_342_1.webp"
+    ]
+  },
+  {
+    "id": 344,
+    "question": "Identify the parts no- 5,6,7 and 8",
+    "type": "multi",
+    "options": [
+      "Cover",
+      "Cover studs",
+      "Body",
+      "Disc",
+      "seat ring",
+      "Cover nuts",
+      "Cover Gasket"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "images": [
+      "images/q_344_1.webp"
+    ]
+  },
+  {
+    "id": 345,
+    "question": "While bunkering is going on, what will be the most important thing to monitor",
+    "type": "single",
+    "options": [
+      "Oil sounding in the tank being filled",
+      "Oil sample is being taken",
+      "Temperature of oil being supplied",
+      "Oil sounding in bunker barge"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 346,
+    "question": "The give picture is of a",
+    "type": "multi",
+    "options": [
+      "Two way Cock",
+      "Four way cock",
+      "Ball Valve",
+      "Three Way Cock"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_346_1.webp"
+    ]
+  },
+  {
+    "id": 347,
+    "question": "Identify the valve which will prevent back flow",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_347_1.webp",
+      "images/q_347_2.webp",
+      "images/q_347_3.webp"
+    ]
+  },
+  {
+    "id": 348,
+    "question": "Identify the free flow valve",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_348_1.webp"
+    ]
+  },
+  {
+    "id": 349,
+    "question": "Identify the non return valve",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_347_3.webp"
+    ]
+  },
+  {
+    "id": 350,
+    "question": "\"SPRING\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Ball Valve",
+      "Gate Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 351,
+    "question": "Most common use of Cock is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Ballast line",
+      "Steam line",
+      "Gauge glass"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 352,
+    "question": "\"HAND WHEEL\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Ball Valve",
+      "Gate Valve / Globe Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 353,
+    "question": "Most common use of Non Return valve is ___________",
+    "type": "single",
+    "options": [
+      "Bilge line",
+      "Ballast line",
+      "Steam line",
+      "Gauge glass"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 354,
+    "question": "\"SOLENOID\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Electrically Operated",
+      "Gate Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 355,
+    "question": "Overboard discharge from accommodation",
+    "type": "single",
+    "options": [
+      "Swing valve",
+      "Ball valve",
+      "Butterfly valve",
+      "Cock valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 356,
+    "question": "The Function of \"FILTER\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 357,
+    "question": "\"HYDRAULIC DEVICE\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Exhaust Valve",
+      "Ball Valve",
+      "Relief Valves",
+      "Safety Valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 358,
+    "question": "What Maintenance task should be carried out on Valves",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Grinding and gland packing renewal",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 359,
+    "question": "Most common use of Fire hydrant is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Gauge glass",
+      "Steam line",
+      "Ballast line"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 360,
+    "question": "The give picture is of a",
+    "type": "multi",
+    "options": [
+      "Three way valve",
+      "Ball valve",
+      "Two way valve",
+      "Four way valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_360_1.webp"
+    ]
+  },
+  {
+    "id": 361,
+    "question": "Most common use of Globe valve is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Steam line",
+      "Gauge glass",
+      "Ballast line"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 362,
+    "question": "Quick Closing Valves are fitted on",
+    "type": "single",
+    "options": [
+      "Ballast tanks",
+      "Air Bottles",
+      "Fuel tanks",
+      "Generator engine"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 363,
+    "question": "\"CAM OPERATED\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Globe Valve",
+      "Safety Valve",
+      "Exhaust Valve",
+      "Gate Valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 364,
+    "question": "Waste material generated during maintenance work are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Dirty water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 365,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "five way cock",
+      "two way cock",
+      "four way cock",
+      "three way cock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_365_1.webp"
+    ]
+  },
+  {
+    "id": 366,
+    "question": "The empty space provided for fixing gland in valve is called",
+    "type": "multi",
+    "options": [
+      "Gland packing",
+      "Yoke bush",
+      "stuffing box",
+      "gland extractor"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 367,
+    "question": "The Function of \"FILTER\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 368,
+    "question": "Function of thermostat in hot water supply system is to",
+    "type": "single",
+    "options": [
+      "Maintain pressure",
+      "Maintain temperature",
+      "Maintain level",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 369,
+    "question": "What joint material is used in S.W line",
+    "type": "single",
+    "options": [
+      "Felt",
+      "Thermal Material",
+      "Rubber",
+      "Sponge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 370,
+    "question": "To prevent leakage between two joining flanges we use,",
+    "type": "single",
+    "options": [
+      "Gland packing",
+      "Gasket",
+      "Dr. Fixit",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 371,
+    "question": "What Maintenance task should be carried out on Filters",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 372,
+    "question": "The word 'auxiliary' means giving assistance or support, aiding, helping",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 373,
+    "question": "All systems and machinery aiding the main engine or propulsion gear to perform its function could be grouped together as",
+    "type": "single",
+    "options": [
+      "Auxiliary",
+      "Machinery",
+      "Piping",
+      "System"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 374,
+    "question": "Pump is a Auxiliary machinery",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 375,
+    "question": "Valve is a auxiliary machinery",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 376,
+    "question": "________ are the most important of any system that has to deal with flow of fluids",
+    "type": "single",
+    "options": [
+      "Valves",
+      "Boiler",
+      "Filter",
+      "Cooler"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 377,
+    "question": "Basic requirement in a system is Not to control the flow to achieve required functions",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 378,
+    "question": "Before opening any valve or Cock, must check",
+    "type": "single",
+    "options": [
+      "Direction of flow",
+      "Level",
+      "Rotation",
+      "Flow rate"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 379,
+    "question": "Function of valve is",
+    "type": "single",
+    "options": [
+      "Not to Direct flow in desired directions",
+      "with other devices maintain pressure or level, or temperature.",
+      "Not to Vary the amount of flow;",
+      "Not to Allow flow only in one direction"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 380,
+    "question": "Flow control or interruption is done in cocks by not rotating the plug",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 381,
+    "question": "Valves are designed and incorporated in a system to achieve one or more functions, that are",
+    "type": "multi",
+    "options": [
+      "Allow flow only in one direction",
+      "Vary the amount of flow;",
+      "with other devices maintain pressure or level, or temperature.",
+      "Direct flow in desired directions",
+      "Stop or allow flow"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 382,
+    "question": "Globe valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 383,
+    "question": "Gate valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 384,
+    "question": "Cock ( ball or tapered type) is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 385,
+    "question": "Butterfly valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 386,
+    "question": "Check valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 387,
+    "question": "Spring loaded valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      5
+    ],
+    "images": []
+  },
+  {
+    "id": 388,
+    "question": "Diaphragm valve is to",
+    "type": "single",
+    "options": [
+      "allow , stop, or vary flow",
+      "direct flow",
+      "Electrically operated remote shut off or open",
+      "Relieve pressure"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 389,
+    "question": "Type of Check valve (More than one answer)",
+    "type": "multi",
+    "options": [
+      "Lift",
+      "Swing",
+      "Spring",
+      "Ball",
+      "Solenoid"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 390,
+    "question": "Pilot valve is to",
+    "type": "single",
+    "options": [
+      "allow , stop, or vary flow",
+      "direct flow",
+      "Electrically operated remote shut off or open",
+      "Relieve pressure"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 391,
+    "question": "Another commonly used name of Gate valve is",
+    "type": "single",
+    "options": [
+      "Sluice valve",
+      "Globe Valve",
+      "Pilot valve",
+      "Cock valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 392,
+    "question": "Gate valve has advantage over the globe valve for straight flow characteristic",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 393,
+    "question": "Swing valve also known as",
+    "type": "single",
+    "options": [
+      "Storm Valve",
+      "Check valve",
+      "Ball valve",
+      "Globe valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 394,
+    "question": "Identify the picture",
+    "type": "single",
+    "options": [
+      "Quick closing valve",
+      "Solenoid valve",
+      "Pilot valve",
+      "Spring valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_394_1.webp"
+    ]
+  },
+  {
+    "id": 395,
+    "question": "What is to be checked on a running Pump, during watch.",
+    "type": "single",
+    "options": [
+      "Oil coming out of water side",
+      "Discharge pressure of liquid",
+      "Exhaust temperature",
+      "Steering angle"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 396,
+    "question": "What is to be checked on a running Oil Transfer Pump, during watch.",
+    "type": "single",
+    "options": [
+      "Oil coming out of water side",
+      "Level in the tank",
+      "Water level",
+      "Weather conditions"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 397,
+    "question": "While keeping a watch what will you check on a pump that is in operation",
+    "type": "single",
+    "options": [
+      "Line Valves are Open",
+      "Suction and discharge pressure",
+      "Temperature of liquid",
+      "Speed"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 398,
+    "question": "While bunkering is going on, what will be the most important thing to monitor",
+    "type": "single",
+    "options": [
+      "Oil sounding in the tank being filled",
+      "Oil sample is being taken",
+      "Temperature of oil being supplied",
+      "Oil sounding in bunker barge"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 399,
+    "question": "The Function of a pumps is to",
+    "type": "single",
+    "options": [
+      "Trap solid particles",
+      "Separate solid and liquids",
+      "Pressurize air or gases",
+      "Pressurize liquids"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 400,
+    "question": "During operation, the inner parts of a centrifugal pump",
+    "type": "single",
+    "options": [
+      "Rotates",
+      "Reciprocates",
+      "Oscillates",
+      "Remain stationary"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 401,
+    "question": "What Maintenance task should be carried out on Pumps",
+    "type": "single",
+    "options": [
+      "Impeller, wear rings and rotor assembly inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Cleaning, varnishing, baking and insulation check",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 402,
+    "question": "The Function of \"FILTERS\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 403,
+    "question": "Pump most commonly used for L.O. system of generator engines is _________ type.",
+    "type": "single",
+    "options": [
+      "Reciprocating",
+      "Gear",
+      "Screw",
+      "Vane"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 404,
+    "question": "The unit of Tank Capacity/content is",
+    "type": "single",
+    "options": [
+      "Kg/cm2 or Bar",
+      "Cubic meters or Liters",
+      "Minutes",
+      "Kilowatt"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 405,
+    "question": "A cooler is a type of ________",
+    "type": "single",
+    "options": [
+      "Heat exchanger",
+      "Air conditioner",
+      "Compressor",
+      "Machine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 406,
+    "question": "Most common use of Fire hydrant is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Gauge glass",
+      "Steam line",
+      "Ballast line"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 407,
+    "question": "Oil cargo is discharged from tankers using",
+    "type": "single",
+    "options": [
+      "Vane type pump",
+      "Screw pump",
+      "Gear pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 408,
+    "question": "Which of the following is not a ‘Heat Exchanger’?",
+    "type": "single",
+    "options": [
+      "Air cooler",
+      "Fridge condenser",
+      "Fuel injector",
+      "Oil heater"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 409,
+    "question": "Pyrometers are commonly used for",
+    "type": "single",
+    "options": [
+      "Cooling water",
+      "Exhaust temperature",
+      "Lubricaing oil Pressure",
+      "Lubricating oils"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 410,
+    "question": "Centrifugal Pump is a part of the _________________ system.",
+    "type": "single",
+    "options": [
+      "Fuel oil",
+      "Propulsion",
+      "Ballast",
+      "Bilge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 411,
+    "question": "A gear pump is most suited for",
+    "type": "single",
+    "options": [
+      "Water",
+      "Gas",
+      "Oil",
+      "Air"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 412,
+    "question": "On board ships a fire pump is a type of",
+    "type": "single",
+    "options": [
+      "Reciprocating",
+      "Centrifugal",
+      "Screw",
+      "Gear"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 413,
+    "question": "Waste material generated during maintenance work are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Fresh water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 414,
+    "question": "Which of the following waste material generated during maintenance work can be burnt in incinerator are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Dirty water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 415,
+    "question": "A pump is not a device that transfers energy to a fluid passing through it.",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 416,
+    "question": "Pumps change both the velocity and the pressure of the fluid passing through it",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 417,
+    "question": "The ratio of Velocity and Pressure changes depends upon the type and the speed of the pump",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 418,
+    "question": "Reciprocating Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 419,
+    "question": "Centrifugal Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 420,
+    "question": "Gear Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 421,
+    "question": "Screw Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 422,
+    "question": "Eductors",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 423,
+    "question": "Hand Pump (Reciprocating Type)",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      5
+    ],
+    "images": []
+  },
+  {
+    "id": 424,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 425,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_425_1.webp"
+    ]
+  },
+  {
+    "id": 426,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_426_1.webp"
+    ]
+  },
+  {
+    "id": 427,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_427_1.webp"
+    ]
+  },
+  {
+    "id": 428,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Reciprocating pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 429,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Hand pump",
+      "Gear pump",
+      "Centrifugal pump",
+      "Screw pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_429_1.webp"
+    ]
+  },
+  {
+    "id": 430,
+    "question": "Identify the Item",
+    "type": "single",
+    "options": [
+      "Hand pump",
+      "Gear pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_430_1.webp"
+    ]
+  },
+  {
+    "id": 431,
+    "question": "Hand Pump (Reciprocating Type) is fitted on generator engines for priming lub oil system before starting the engine",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 432,
+    "question": "Eductors are used for stripping of ballast tanks and creating vacuum in fresh water generator",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 433,
+    "question": "Sludge pumps are single screw pump",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 434,
+    "question": "Identify the parts 1,2,3 and 4",
+    "type": "multi",
+    "options": [
+      "Suction valve",
+      "Inlet to pump",
+      "Strainer",
+      "Vent valve",
+      "Discharge valve",
+      "Out let to pump"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 435,
+    "question": "Identify the parts 1,2, and 4",
+    "type": "multi",
+    "options": [
+      "Power rotor",
+      "Screw",
+      "Rotor Housing",
+      "Idler",
+      "Gear"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_425_1.webp"
+    ]
+  },
+  {
+    "id": 436,
+    "question": "Identify the parts 1,2,3 and 5",
+    "type": "multi",
+    "options": [
+      "Impeller",
+      "Coupling Spacer",
+      "Impeller wear ring",
+      "Bearing bush",
+      "Casing wear ring",
+      "Top Cover",
+      "Soft Packed Gland"
+    ],
+    "answers": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_427_1.webp"
+    ]
+  },
+  {
+    "id": 437,
+    "question": "Identify the parts 1,2,3 and 4",
+    "type": "multi",
+    "options": [
+      "Suction valve",
+      "Inlet to pump",
+      "Strainer",
+      "Vent valve",
+      "Discharge valve",
+      "Out let to pump"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 438,
+    "question": "Identify the parts 1 and 2",
+    "type": "multi",
+    "options": [
+      "Protective cowl",
+      "Metal Gauze",
+      "Cover",
+      "Filter"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": [
+      "images/q_438_1.webp"
+    ]
+  },
+  {
+    "id": 439,
+    "question": "Identify the parts 1, 2 3 and 5",
+    "type": "multi",
+    "options": [
+      "Idler Gear",
+      "Drive Gear",
+      "Case seal",
+      "Seal",
+      "Drive shaft",
+      "Bushing"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_426_1.webp"
+    ]
+  },
+  {
+    "id": 440,
+    "question": "Identify the parts 1 and 2",
+    "type": "multi",
+    "options": [
+      "Packing Ring",
+      "Shaft sleeve",
+      "Gland",
+      "Ring joints"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": [
+      "images/q_440_1.webp"
+    ]
+  },
+  {
+    "id": 441,
+    "question": "Identify the parts 1 , 2 and 3",
+    "type": "multi",
+    "options": [
+      "Gland Packing",
+      "Shaft",
+      "Gland",
+      "Sleeve",
+      "Bush"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_441_1.webp"
+    ]
+  },
+  {
+    "id": 442,
+    "question": "Identify the parts 1 , 2 , 3 and 7",
+    "type": "multi",
+    "options": [
+      "Impeller",
+      "Shaft Nut",
+      "Volute Casing",
+      "Foundation",
+      "Shaft",
+      "Coupling",
+      "Bearing and Seal"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "images": [
+      "images/q_442_1.webp"
+    ]
+  },
+  {
+    "id": 443,
+    "question": "Stern tube lubrication",
+    "type": "single",
+    "options": [
+      "Gear pump",
+      "Screw pump",
+      "Reciprocating pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 444,
+    "question": "Boiler Feed pumps are",
+    "type": "single",
+    "options": [
+      "Gear pump",
+      "Screw pump",
+      "Reciprocating pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 445,
+    "question": "The function of the macerator pump is to break the sewage into small pieces",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 446,
+    "question": "Following chambers are provided in sewage treatment plant (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Aeration",
+      "Settling",
+      "Chlorination",
+      "Cooling",
+      "Evaporation"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 447,
+    "question": "What Maintenance task should be carried out on Air Compressors",
+    "type": "single",
+    "options": [
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "First & second stage valves overhaul and inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 448,
+    "question": "Thrust block is located at",
+    "type": "single",
+    "options": [
+      "Aft of ME",
+      "Forward side ME",
+      "Near tails shaft",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 449,
+    "question": "In the shafting system the last shaft is called tail shaft, where propeller is connected",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 450,
+    "question": "Which is used as disinfectant in Sewage Plant",
+    "type": "single",
+    "options": [
+      "Alkali tablet",
+      "Chlorine tablet",
+      "Crocin tablet",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 451,
+    "question": "Toxic gas associated with sewage plant is 1.Methane 2.Hydrogen sulphide 3.Ammonia 4.Acetylene 5.Carbon Dioxide",
+    "type": "multi",
+    "options": [
+      "1,2,3,4",
+      "1,2,4,5",
+      "1,2,3,5",
+      "1,3,4,5"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 452,
+    "question": "Which gas in air helping to form Bactria for decomposing of sewage",
+    "type": "single",
+    "options": [
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Oxygen",
+      "Other gas"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 453,
+    "question": "Sewage treatment plant provided with following chambers 1.Aeration chamber 2.Collection Chamber 3.Settling chamber 4.Recirculation chamber 5.Chlorination chamber",
+    "type": "multi",
+    "options": [
+      "1,2,3",
+      "1,3,4",
+      "1,3,5",
+      "1,2,5"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 454,
+    "question": "Which regulation states that sewage cannot be pumped out without treatment",
+    "type": "single",
+    "options": [
+      "SOLAS",
+      "MMD",
+      "PSC",
+      "MARPOL"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 455,
+    "question": "The macerator pump in sewage plant used for,",
+    "type": "single",
+    "options": [
+      "Pumping out sewage from plant",
+      "Breaking the incoming sewage",
+      "Circulating the sewage in the plant",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 456,
+    "question": "For overboard discharge, the oil content in the water coming out from OWS should not exceed_____ PPM",
+    "type": "single",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 457,
+    "question": "Which regulation states that Engine room bilge water should not be pumped out directly",
+    "type": "single",
+    "options": [
+      "SOLAS",
+      "PSC",
+      "MARPOL",
+      "STCW"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 458,
+    "question": "Bilge water can be pumped out directly overboard",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 459,
+    "question": "Purifier is a part of the _________________ system.",
+    "type": "single",
+    "options": [
+      "Bilge",
+      "Ballast",
+      "Fuel oil",
+      "Propulsion"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 460,
+    "question": "Purifiers is related to __________________.",
+    "type": "single",
+    "options": [
+      "Evaporator",
+      "Oil",
+      "Steam generation",
+      "Steering"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 461,
+    "question": "The Function of a Purifiers is to",
+    "type": "single",
+    "options": [
+      "To trap solid impurity",
+      "To trap solid and liquid impurity",
+      "To pressurize air or gas",
+      "To pressurize liquid"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 462,
+    "question": "The Function of a compressor is to",
+    "type": "single",
+    "options": [
+      "To trap solid impurity",
+      "To trap solid and liquid impurity",
+      "To pressurize air or gas",
+      "To pressurize liquid"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 463,
+    "question": "Sewage Treatment Plant is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing Vegetables"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 464,
+    "question": "Compressed air system is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing Vegetables"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 465,
+    "question": "Domestic fridge is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing fish, meat, vegetables"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 466,
+    "question": "Select the correct option of major components in Domestic fridge system 1.Compressor 2.Condenser 3.Fuel injector 4.Pump 5.Expansion Valve 6.Evaporator 7.Globe valve",
+    "type": "single",
+    "options": [
+      "1,2,4,5",
+      "1,2,3,6",
+      "1,2,5,6",
+      "4,5,6,7"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 467,
+    "question": "Purpose of expansion valve in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 468,
+    "question": "Purpose of compressor in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 469,
+    "question": "Purpose of condenser in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 470,
+    "question": "Purpose of evaporator in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 471,
+    "question": "Recommended disposal of used chemical cans",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Keep in a drum on burn onboard",
+      "Collect and land ashore",
+      "Dispose as per maker instructions"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 472,
+    "question": "Recommended disposal of incinerated ash",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Collect and Incinerate",
+      "Collect and land ashore",
+      "Keep in a drum on burn onboard"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 473,
+    "question": "Recommended disposal of waste oil and grease is",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Collect and Incinerate",
+      "Keep in a drum on burn onboard",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 474,
+    "question": "Recommended disposal of waste oil and grease is",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Keep in a drum on burn onboard",
+      "Collect and hand over to reception facility",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 475,
+    "question": "Before supplying steam , line should be warmed up and draining of condensed water to be carried out to avoid",
+    "type": "single",
+    "options": [
+      "Steam Hammering",
+      "Water Hammering",
+      "Hammering",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 476,
+    "question": "Air conditioning is an arrangement that controls the quality of air within a space, either by cooling or by heating as required",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 477,
+    "question": "Onboard ship in the AC system air is supplied by,",
+    "type": "single",
+    "options": [
+      "Large axial flow fans",
+      "Compressor",
+      "Centrifugal blowers",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 478,
+    "question": "Natural Draft means,",
+    "type": "single",
+    "options": [
+      "Ventilation supply by fan",
+      "Ventilation supply without fan",
+      "Supply by compressed air",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 479,
+    "question": "Function of thermostat in hot water supply system is to",
+    "type": "single",
+    "options": [
+      "Maintain pressure",
+      "Maintain temperature",
+      "Maintain level",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 480,
+    "question": "In cold region the diesel oil to be heated to decrease the viscosity",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 481,
+    "question": "For maintaining Viscosity of HFO we have to,",
+    "type": "single",
+    "options": [
+      "Heat the fuel",
+      "Cool the fuel",
+      "Don’t heat or cool it",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 482,
+    "question": "Hydrophore system consist of",
+    "type": "multi",
+    "options": [
+      "Pressure tank",
+      "Pressure switch",
+      "FO pump",
+      "Multistage pump",
+      "None of the above"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 483,
+    "question": "What joint material is used in S.W line",
+    "type": "single",
+    "options": [
+      "Felt",
+      "Thermal Material",
+      "Rubber",
+      "Sponge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 484,
+    "question": "Ring type joint gasket used to seal flanged connections subject to,",
+    "type": "single",
+    "options": [
+      "S.W line",
+      "L.O line",
+      "High pressure and temperature line",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 485,
+    "question": "To prevent leakage between two joining flanges we use,",
+    "type": "single",
+    "options": [
+      "Gland packing",
+      "Gasket",
+      "Dr. Fixit",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 486,
+    "question": "How many gauge-glasses are provided on an oil fired boiler",
+    "type": "single",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 487,
+    "question": "Fresh water generator on the ships produces",
+    "type": "single",
+    "options": [
+      "Drinking water",
+      "Fresh water from sea water",
+      "Sea water from fresh water",
+      "Clean water from bilge water"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 488,
+    "question": "Identify the Equipment",
+    "type": "single",
+    "options": [
+      "Fresh water generator",
+      "Boiler",
+      "Oily water separator",
+      "Pumps"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_488_1.webp"
+    ]
+  },
+  {
+    "id": 489,
+    "question": "Identify the following part",
+    "type": "single",
+    "options": [
+      "Rubber Gasket",
+      "Steam gasket",
+      "Metal Gasket",
+      "Flange"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_489_1.webp"
+    ]
+  },
+  {
+    "id": 490,
+    "question": "What Maintenance task should be carried out on Filters",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection.",
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 491,
+    "question": "Identify the item",
+    "type": "single",
+    "options": [
+      "Auto Clean Filter",
+      "Duplex Filter",
+      "Primery Filter",
+      "Strainer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_491_1.webp"
+    ]
+  },
+  {
+    "id": 492,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Centrifugal separators"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_492_1.webp"
+    ]
+  },
+  {
+    "id": 493,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Hydrophore"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_493_1.webp"
+    ]
+  },
+  {
+    "id": 494,
+    "question": "Identify the Fig:",
+    "type": "single",
+    "options": [
+      "Fresh water Generator",
+      "OWS",
+      "Boiler",
+      "Oil purifier",
+      "Hydrophore"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_494_1.webp"
+    ]
+  },
+  {
+    "id": 495,
+    "question": "Identify the items: 2,4, 5 and 6",
+    "type": "multi",
+    "options": [
+      "Main Engine",
+      "flywheel",
+      "Gear Box",
+      "Shaft Generator",
+      "Stern Tube",
+      "Propeller shaft",
+      "Propeller"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_495_1.webp"
+    ]
+  },
+  {
+    "id": 496,
+    "question": "Identify the Given Fig:",
+    "type": "single",
+    "options": [
+      "Strainer",
+      "Auto clean Filter",
+      "Primery Filter",
+      "Duplex Filter"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_496_1.webp"
+    ]
+  },
+  {
+    "id": 497,
+    "question": "Centrifugal separators are very efficient machines for removing water and solid suspended particles from fuel oils and lubricating oils.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 498,
+    "question": "Strainer is name given to the equipment that separates large particles such as sand and other solid particles",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 499,
+    "question": "Strainers are fitted on the suction side of pumps",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 500,
+    "question": "The common name for the diesel for ships is 'Marine Diesel Oil",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 501,
+    "question": "The fuel oil used in diesel engines on board is of very low quality and is called Heavy Fuel Oil (HFO)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 502,
+    "question": "Lube Oil does not prevents wear and tear of machinery parts",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 503,
+    "question": "Identify the Item",
+    "type": "single",
+    "options": [
+      "Special air nozzle",
+      "Auto clean filter",
+      "Strainer",
+      "Water Nozzle"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_503_1.webp"
+    ]
+  },
+  {
+    "id": 504,
+    "question": "Identify the Parts 1,2,5,and 7",
+    "type": "multi",
+    "options": [
+      "Bowl",
+      "Vertical Shaft",
+      "Frame",
+      "Gear Pump",
+      "Horizontal Shaft",
+      "Spiral Gear",
+      "Motor",
+      "Frame Cover",
+      "Friction Clutch"
+    ],
+    "answers": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "images": [
+      "images/q_504_1.webp"
+    ]
+  },
+  {
+    "id": 505,
+    "question": "Identify the Parts 1,2,3, 6 and 7",
+    "type": "multi",
+    "options": [
+      "Burner Assy",
+      "Fan",
+      "Cover Plate",
+      "Funnel Base",
+      "Lower Drum",
+      "Inspection Hole",
+      "Cover",
+      "Water Tube",
+      "Upper Drum"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4,
+      8
+    ],
+    "images": [
+      "images/q_505_1.webp"
+    ]
+  },
+  {
+    "id": 506,
+    "question": "Meat and Fish room are maintained at ______ degree celsius and vegetable and Diary room at _______ Degree celsius. Seamanship,",
+    "type": "multi",
+    "options": [
+      "-18",
+      "-15",
+      "-5",
+      "5",
+      "18",
+      "-10"
+    ],
+    "answers": [
+      0,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 507,
+    "question": "An Oily Water Separator removes the oil traces from the bilge water",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 508,
+    "question": "Identify the Domestic Fridge System parts 1, 2 ,3 and 4",
+    "type": "multi",
+    "options": [
+      "Compressor",
+      "Condenser",
+      "Evaporator",
+      "Expansion Device",
+      "Motor",
+      "Cooler",
+      "Hear exchanger"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_508_1.webp"
+    ]
+  },
+  {
+    "id": 509,
+    "question": "In OWS, If oil content is more than 15 ppm , water is again put back to the ____________.",
+    "type": "single",
+    "options": [
+      "Bilge water holding tank.",
+      "Seawage tank",
+      "Dirty oil tank",
+      "Daily Tank"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 510,
+    "question": "All diesel engines are on board fall in the category of ____________________",
+    "type": "single",
+    "options": [
+      "Internal Combustion Engine",
+      "External Combustion engine",
+      "Compression Ignition Engine",
+      "Medium combustion engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 511,
+    "question": "The piston and cylinder are matched pafts, fitted closely to allow the piston to glide easily with little clearance at the sides within the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 512,
+    "question": "The top of the cylinder is closed and has a space for the combustion chamber.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 513,
+    "question": "The connecting rod transmits the up-and-down motion of the piston to the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 514,
+    "question": "When the piston is at the highest point in the cylinder, the position is called the Top Dead Center (TDC)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 515,
+    "question": "When the piston is at its lowest point in the cylinder, the position is called the Bottom Dead Center (BDC).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 516,
+    "question": "When the piston is at the lowest point in the cylinder, the position is called the Top Dead Center (TDC)",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 517,
+    "question": "When the piston is at its highest point in the cylinder, the position is called the Bottom Dead Center (BDC).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 518,
+    "question": "All diesel engines are on board fall in the category of Internal Combustion Engine (ICE).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 519,
+    "question": "Compression Ignition Engines also known as Diesel Engines",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 520,
+    "question": "An engine is a device that converts heat energy into Electrical energy to perform work.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 521,
+    "question": "An internal combustion engine the combustion that occurs within the cylinders produces energy and this energy moves the parts of the engine that drives the equipment.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 522,
+    "question": "An engine uses both reciprocating motion and rotary motion to transmit energy",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 523,
+    "question": "Four main parts of an engine are, a cylinder, a piston, a connecting rod, and a-crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 524,
+    "question": "An internal combustion engine is any engine in which fuel is not burned within its cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 525,
+    "question": "Internal Combustion Engines are of mainly ____ types",
+    "type": "multi",
+    "options": [
+      "Spark Ignition",
+      "Compression Ignition",
+      "Fuel Ignition",
+      "Gas Ignition"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 526,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly ___________ degree",
+    "type": "single",
+    "options": [
+      "90",
+      "180",
+      "160",
+      "360"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 527,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly one half of a revolution",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 528,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly 360 degree",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 529,
+    "question": "Each movement of the piston from top to bottorn or from bottom to top is called a stroke",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 530,
+    "question": "Each movement of the piston from top to bottorn or from bottom to top is called a _______",
+    "type": "single",
+    "options": [
+      "Stroke",
+      "TDC",
+      "BDC",
+      "Intake",
+      "Compression"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 531,
+    "question": "Air enters into the cylinder as the piston moves from TDC towards BDC. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 532,
+    "question": "Air is compressed as the piston moves from BDC towards TDC & temperature rises. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 533,
+    "question": "Just before the TDC Fuel is injected at high pressure and it ignites. Pressure and temperature increases further and pushes the piston. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 534,
+    "question": "Fresh air starts entering and the burnt gases are removed from the cylinder, This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 535,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 536,
+    "question": "Two - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 537,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down. A cycle occurs during two revolutions of the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 538,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down. A cycle occurs during one revolutions of the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 539,
+    "question": "Turbo-alternator is a generator , operating on steam produced from waste heat of main engine exhaust gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 540,
+    "question": "Shaft-generators driven by the main engine.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 541,
+    "question": "Due to much higher specific heat per unit volume of fluidas compared to oil and air, water is the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 542,
+    "question": "Due to much higher specific heat per unit volume of fluid ____________ is the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "Air",
+      "Water",
+      "Oil",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 543,
+    "question": "Due to much higher specific heat per unit volume of fluid as compared to oil and air, water is not the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 544,
+    "question": "Advantages of using water against oil for cooling are",
+    "type": "multi",
+    "options": [
+      "Not costly",
+      "Easily available",
+      "Can be Heated to higher temperature",
+      "Much higher specific heat per unit volume of fluid"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 545,
+    "question": "Cylinder lubrication oil reduces frictional resistance between piston rings and liners, neutralises acidic conditions created by the products of combustions, and act as an insulting film between cylinder wall and hot gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 546,
+    "question": "Cylinder lubrication oil not reduces frictional resistance between piston rings and liners, neutralises acidic conditions created by the products of combustions, and act as an insulting film between cylinder wall and hot gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 547,
+    "question": "Function of the camshaft is to operate fuel pumps for each unit, operate exhaust valves, and it may operate ___________ for starting the engine.",
+    "type": "single",
+    "options": [
+      "Pilot air valve",
+      "Fuel injector",
+      "Indicator cock",
+      "Inlet valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 548,
+    "question": "Function of the camshaft is to operate ______",
+    "type": "multi",
+    "options": [
+      "Fuel pumps",
+      "Exhaust valve",
+      "Pilot Air valve",
+      "Fuel Injector",
+      "Indicator cock"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 549,
+    "question": "Functions of ___________ are: reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "single",
+    "options": [
+      "Lubricating oil",
+      "Fuel oil",
+      "Cooling water",
+      "Turbocharger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 550,
+    "question": "Functions of lubricating oil are: Not reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 551,
+    "question": "Functions of lubricating oil are: reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "multi",
+    "options": [
+      "reducing friction",
+      "Cooling",
+      "Cleaning",
+      "Protecting corrosion"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 552,
+    "question": "Crank case lubricating oil is used for lubricating",
+    "type": "single",
+    "options": [
+      "Main bearing",
+      "Cylinder liner",
+      "Fuel pump",
+      "Cooling water pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 553,
+    "question": "Supplying air at pressure higher than atmospheric pressure increases it density and allows for more efficient combustion of greater quantity of fuel within the same volumetric space in the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 554,
+    "question": "Supplying air at pressure lower than atmospheric pressure increases it density and allows for more efficient combustion of greater quantity of fuel within the same volumetric space in the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 555,
+    "question": "Function of Sea Water Cooling system is mainly to cool",
+    "type": "multi",
+    "options": [
+      "Charge air",
+      "Jacket cooling water",
+      "Lubricating oil",
+      "Cylinder liner",
+      "Piston"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 556,
+    "question": "Function of the air charging system is to supply air to the cylinders.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 557,
+    "question": "The charge air entering the cylinders first scavenge and fill up the space with fresh air. The efficiency of the system has to be such that all exhaust gases are removed and the cylinder gets charged at pressure higher than the atmospheric is called (supercharging).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 558,
+    "question": "The charge air entering the cylinders first scavenge and fill up the space with fresh air. The efficiency of the system has to be such that all exhaust gases are removed and the cylinder gets charged at pressure higher than the atmospheric is called__________",
+    "type": "single",
+    "options": [
+      "Supercharging",
+      "Turbo charging",
+      "Undercharging",
+      "All of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 559,
+    "question": "Crankcase relief door is to limit damage in case of crankcase explosion",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 560,
+    "question": "Crankcase relief door is Not to limit damage in case of crankcase explosion",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 561,
+    "question": "Over speed trip in case engine tends to go beyond the set limits",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 562,
+    "question": "Oil mist detector is to detect the oil mist concentration with in the crankcase",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 563,
+    "question": "Oil mist detector is not to detect the oil mist concentration with in the crankcase",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  }
+]

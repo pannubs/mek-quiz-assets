@@ -1,0 +1,104 @@
+{
+  "total_questions": 563,
+  "total_sets": 14,
+  "sets": [
+    {
+      "set": 1,
+      "title": "MEK Practice Set 1",
+      "file": "sets/set-1.json",
+      "count": 40,
+      "range": "Q.1 – Q.40"
+    },
+    {
+      "set": 2,
+      "title": "MEK Practice Set 2",
+      "file": "sets/set-2.json",
+      "count": 40,
+      "range": "Q.41 – Q.80"
+    },
+    {
+      "set": 3,
+      "title": "MEK Practice Set 3",
+      "file": "sets/set-3.json",
+      "count": 40,
+      "range": "Q.81 – Q.120"
+    },
+    {
+      "set": 4,
+      "title": "MEK Practice Set 4",
+      "file": "sets/set-4.json",
+      "count": 40,
+      "range": "Q.121 – Q.160"
+    },
+    {
+      "set": 5,
+      "title": "MEK Practice Set 5",
+      "file": "sets/set-5.json",
+      "count": 40,
+      "range": "Q.161 – Q.200"
+    },
+    {
+      "set": 6,
+      "title": "MEK Practice Set 6",
+      "file": "sets/set-6.json",
+      "count": 40,
+      "range": "Q.201 – Q.240"
+    },
+    {
+      "set": 7,
+      "title": "MEK Practice Set 7",
+      "file": "sets/set-7.json",
+      "count": 40,
+      "range": "Q.241 – Q.280"
+    },
+    {
+      "set": 8,
+      "title": "MEK Practice Set 8",
+      "file": "sets/set-8.json",
+      "count": 40,
+      "range": "Q.281 – Q.320"
+    },
+    {
+      "set": 9,
+      "title": "MEK Practice Set 9",
+      "file": "sets/set-9.json",
+      "count": 40,
+      "range": "Q.321 – Q.360"
+    },
+    {
+      "set": 10,
+      "title": "MEK Practice Set 10",
+      "file": "sets/set-10.json",
+      "count": 40,
+      "range": "Q.361 – Q.400"
+    },
+    {
+      "set": 11,
+      "title": "MEK Practice Set 11",
+      "file": "sets/set-11.json",
+      "count": 40,
+      "range": "Q.401 – Q.440"
+    },
+    {
+      "set": 12,
+      "title": "MEK Practice Set 12",
+      "file": "sets/set-12.json",
+      "count": 40,
+      "range": "Q.441 – Q.480"
+    },
+    {
+      "set": 13,
+      "title": "MEK Practice Set 13",
+      "file": "sets/set-13.json",
+      "count": 40,
+      "range": "Q.481 – Q.520"
+    },
+    {
+      "set": 14,
+      "title": "MEK Practice Set 14",
+      "file": "sets/set-14.json",
+      "count": 43,
+      "range": "Q.521 – Q.563"
+    }
+  ]
+}

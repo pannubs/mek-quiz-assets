@@ -1,0 +1,608 @@
+[
+  {
+    "id": 441,
+    "question": "Identify the parts 1 , 2 and 3",
+    "type": "multi",
+    "options": [
+      "Gland Packing",
+      "Shaft",
+      "Gland",
+      "Sleeve",
+      "Bush"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_441_1.webp"
+    ]
+  },
+  {
+    "id": 442,
+    "question": "Identify the parts 1 , 2 , 3 and 7",
+    "type": "multi",
+    "options": [
+      "Impeller",
+      "Shaft Nut",
+      "Volute Casing",
+      "Foundation",
+      "Shaft",
+      "Coupling",
+      "Bearing and Seal"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "images": [
+      "images/q_442_1.webp"
+    ]
+  },
+  {
+    "id": 443,
+    "question": "Stern tube lubrication",
+    "type": "single",
+    "options": [
+      "Gear pump",
+      "Screw pump",
+      "Reciprocating pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 444,
+    "question": "Boiler Feed pumps are",
+    "type": "single",
+    "options": [
+      "Gear pump",
+      "Screw pump",
+      "Reciprocating pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 445,
+    "question": "The function of the macerator pump is to break the sewage into small pieces",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 446,
+    "question": "Following chambers are provided in sewage treatment plant (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Aeration",
+      "Settling",
+      "Chlorination",
+      "Cooling",
+      "Evaporation"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 447,
+    "question": "What Maintenance task should be carried out on Air Compressors",
+    "type": "single",
+    "options": [
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "First & second stage valves overhaul and inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 448,
+    "question": "Thrust block is located at",
+    "type": "single",
+    "options": [
+      "Aft of ME",
+      "Forward side ME",
+      "Near tails shaft",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 449,
+    "question": "In the shafting system the last shaft is called tail shaft, where propeller is connected",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 450,
+    "question": "Which is used as disinfectant in Sewage Plant",
+    "type": "single",
+    "options": [
+      "Alkali tablet",
+      "Chlorine tablet",
+      "Crocin tablet",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 451,
+    "question": "Toxic gas associated with sewage plant is 1.Methane 2.Hydrogen sulphide 3.Ammonia 4.Acetylene 5.Carbon Dioxide",
+    "type": "multi",
+    "options": [
+      "1,2,3,4",
+      "1,2,4,5",
+      "1,2,3,5",
+      "1,3,4,5"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 452,
+    "question": "Which gas in air helping to form Bactria for decomposing of sewage",
+    "type": "single",
+    "options": [
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Oxygen",
+      "Other gas"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 453,
+    "question": "Sewage treatment plant provided with following chambers 1.Aeration chamber 2.Collection Chamber 3.Settling chamber 4.Recirculation chamber 5.Chlorination chamber",
+    "type": "multi",
+    "options": [
+      "1,2,3",
+      "1,3,4",
+      "1,3,5",
+      "1,2,5"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 454,
+    "question": "Which regulation states that sewage cannot be pumped out without treatment",
+    "type": "single",
+    "options": [
+      "SOLAS",
+      "MMD",
+      "PSC",
+      "MARPOL"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 455,
+    "question": "The macerator pump in sewage plant used for,",
+    "type": "single",
+    "options": [
+      "Pumping out sewage from plant",
+      "Breaking the incoming sewage",
+      "Circulating the sewage in the plant",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 456,
+    "question": "For overboard discharge, the oil content in the water coming out from OWS should not exceed_____ PPM",
+    "type": "single",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 457,
+    "question": "Which regulation states that Engine room bilge water should not be pumped out directly",
+    "type": "single",
+    "options": [
+      "SOLAS",
+      "PSC",
+      "MARPOL",
+      "STCW"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 458,
+    "question": "Bilge water can be pumped out directly overboard",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 459,
+    "question": "Purifier is a part of the _________________ system.",
+    "type": "single",
+    "options": [
+      "Bilge",
+      "Ballast",
+      "Fuel oil",
+      "Propulsion"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 460,
+    "question": "Purifiers is related to __________________.",
+    "type": "single",
+    "options": [
+      "Evaporator",
+      "Oil",
+      "Steam generation",
+      "Steering"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 461,
+    "question": "The Function of a Purifiers is to",
+    "type": "single",
+    "options": [
+      "To trap solid impurity",
+      "To trap solid and liquid impurity",
+      "To pressurize air or gas",
+      "To pressurize liquid"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 462,
+    "question": "The Function of a compressor is to",
+    "type": "single",
+    "options": [
+      "To trap solid impurity",
+      "To trap solid and liquid impurity",
+      "To pressurize air or gas",
+      "To pressurize liquid"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 463,
+    "question": "Sewage Treatment Plant is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing Vegetables"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 464,
+    "question": "Compressed air system is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing Vegetables"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 465,
+    "question": "Domestic fridge is related to __________________.",
+    "type": "single",
+    "options": [
+      "Human waste",
+      "Starting of Main Engine",
+      "Steering",
+      "Storing fish, meat, vegetables"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 466,
+    "question": "Select the correct option of major components in Domestic fridge system 1.Compressor 2.Condenser 3.Fuel injector 4.Pump 5.Expansion Valve 6.Evaporator 7.Globe valve",
+    "type": "single",
+    "options": [
+      "1,2,4,5",
+      "1,2,3,6",
+      "1,2,5,6",
+      "4,5,6,7"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 467,
+    "question": "Purpose of expansion valve in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 468,
+    "question": "Purpose of compressor in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 469,
+    "question": "Purpose of condenser in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 470,
+    "question": "Purpose of evaporator in refrigeration system is,",
+    "type": "single",
+    "options": [
+      "To absorb the heat and become vapour",
+      "To expand the gas from high pressure to low pressure",
+      "To reject heat and form liquid",
+      "To compress the refrigerant gas"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 471,
+    "question": "Recommended disposal of used chemical cans",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Keep in a drum on burn onboard",
+      "Collect and land ashore",
+      "Dispose as per maker instructions"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 472,
+    "question": "Recommended disposal of incinerated ash",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Collect and Incinerate",
+      "Collect and land ashore",
+      "Keep in a drum on burn onboard"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 473,
+    "question": "Recommended disposal of waste oil and grease is",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Collect and Incinerate",
+      "Keep in a drum on burn onboard",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 474,
+    "question": "Recommended disposal of waste oil and grease is",
+    "type": "single",
+    "options": [
+      "Collect and through at sea during sailing",
+      "Keep in a drum on burn onboard",
+      "Collect and hand over to reception facility",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 475,
+    "question": "Before supplying steam , line should be warmed up and draining of condensed water to be carried out to avoid",
+    "type": "single",
+    "options": [
+      "Steam Hammering",
+      "Water Hammering",
+      "Hammering",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 476,
+    "question": "Air conditioning is an arrangement that controls the quality of air within a space, either by cooling or by heating as required",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 477,
+    "question": "Onboard ship in the AC system air is supplied by,",
+    "type": "single",
+    "options": [
+      "Large axial flow fans",
+      "Compressor",
+      "Centrifugal blowers",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 478,
+    "question": "Natural Draft means,",
+    "type": "single",
+    "options": [
+      "Ventilation supply by fan",
+      "Ventilation supply without fan",
+      "Supply by compressed air",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 479,
+    "question": "Function of thermostat in hot water supply system is to",
+    "type": "single",
+    "options": [
+      "Maintain pressure",
+      "Maintain temperature",
+      "Maintain level",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 480,
+    "question": "In cold region the diesel oil to be heated to decrease the viscosity",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  }
+]

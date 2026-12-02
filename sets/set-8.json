@@ -1,0 +1,640 @@
+[
+  {
+    "id": 281,
+    "question": "Identify the safety item in the picture below",
+    "type": "single",
+    "options": [
+      "Safety Hand gloves",
+      "Safety boiler suit",
+      "Safety shoes",
+      "Safety Ear defenders"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_281_1.webp"
+    ]
+  },
+  {
+    "id": 282,
+    "question": "Identify the safety item in the picture below",
+    "type": "single",
+    "options": [
+      "Disposable gloves",
+      "Disposable boiler suit",
+      "Disposable ear plugs",
+      "Disposable Helmet"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_273_1.webp"
+    ]
+  },
+  {
+    "id": 283,
+    "question": "What does the safety sticker in the picture below stand for.",
+    "type": "single",
+    "options": [
+      "Directions to Embarkation deck",
+      "Directions to Muster station",
+      "Directions to Fire station",
+      "Directions to Bridge wings"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_283_1.webp"
+    ]
+  },
+  {
+    "id": 284,
+    "question": "The item in the following picture will NOT protect your feet",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_284_1.webp"
+    ]
+  },
+  {
+    "id": 285,
+    "question": "The item in the following picture will Protect your Head",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_285_1.webp"
+    ]
+  },
+  {
+    "id": 286,
+    "question": "You CANNOT use Boiler suit to protect your body from harm.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 287,
+    "question": "Welding can damage your eye sight if NOT DONE with proper protection",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 288,
+    "question": "Enclosed Spaces can kill you by SUFFOCATION, if proper safe working procedures are not followed.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 289,
+    "question": "When a Senior Officer Asks you to perform dangerous task without proper safety measures, You must SAY NO.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 290,
+    "question": "You DO NOT need a HOT WORK PERMIT, before doing Hot Work",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 291,
+    "question": "One can have permanent DAMAGE to EAR if proper ear protection is not used.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 292,
+    "question": "Redness in the EYE can be caused by",
+    "type": "single",
+    "options": [
+      "Fall",
+      "Lack of oxygen",
+      "Flying dust",
+      "Welding"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 293,
+    "question": "Which one of the following are Enclosed spaces (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Cargo Holds and Cargo Tanks",
+      "Bridge wings",
+      "Inert Gas scrubber",
+      "Sewage Tanks",
+      "Engine Room",
+      "Steering gear room."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 294,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Soft Hammer",
+      "Ball Pein Hammer",
+      "Sledge Hammer",
+      "Claw"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_294_1.webp"
+    ]
+  },
+  {
+    "id": 295,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Rubber Mallet",
+      "Sledge hammer",
+      "Soft hammer",
+      "Ball Pein hammer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_295_1.webp"
+    ]
+  },
+  {
+    "id": 296,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ball Pein hammer",
+      "Cross Pein hammer",
+      "Chipping hammer",
+      "Soft hammer"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_296_1.webp"
+    ]
+  },
+  {
+    "id": 297,
+    "question": "Identify the following ITEM",
+    "type": "single",
+    "options": [
+      "Chisels",
+      "Eye Bolt",
+      "Bench Vice",
+      "Lifting tackel"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_297_1.webp"
+    ]
+  },
+  {
+    "id": 298,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "File",
+      "Plier",
+      "Chisel",
+      "Punch"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_298_1.webp"
+    ]
+  },
+  {
+    "id": 299,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ring spanner",
+      "Conventional screw spanner",
+      "Double end open jaw spanner",
+      "Slogging Ring spanner"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_299_1.webp"
+    ]
+  },
+  {
+    "id": 300,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Ring spanner",
+      "Conventional screw spanner",
+      "Double end open jaw spanner",
+      "Slogging Ring spanner"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_300_1.webp"
+    ]
+  },
+  {
+    "id": 301,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Sockets.",
+      "Mechanic's pliers",
+      "Straight pipe wrench",
+      "Screw drivers"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_301_1.webp"
+    ]
+  },
+  {
+    "id": 302,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Micrometer",
+      "Steel scale",
+      "Dial gauge",
+      "Vernier calliper"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_302_1.webp"
+    ]
+  },
+  {
+    "id": 303,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Inside caliper",
+      "Jaw",
+      "Outside caliper",
+      "Micrometer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_303_1.webp"
+    ]
+  },
+  {
+    "id": 304,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Dial gauge",
+      "Digital Vernier caliper",
+      "Vernier caliper",
+      "Poker gauge"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_304_1.webp"
+    ]
+  },
+  {
+    "id": 305,
+    "question": "Identify the following Tool",
+    "type": "single",
+    "options": [
+      "Chain block",
+      "Pull block",
+      "Ratchet chain block",
+      "Swivel block"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_305_1.webp"
+    ]
+  },
+  {
+    "id": 306,
+    "question": "What is the following Tool used for",
+    "type": "single",
+    "options": [
+      "Punching holes in gasket sheet",
+      "Punching holes in 5 mm steel sheet",
+      "Punching holes in machinery",
+      "Punching holes in pipes"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_306_1.webp"
+    ]
+  },
+  {
+    "id": 307,
+    "question": "What will you use the following tool for",
+    "type": "single",
+    "options": [
+      "Lifting heavy parts",
+      "Lifting main engine completely",
+      "For making welds",
+      "For breaking old machinery parts."
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_307_1.webp"
+    ]
+  },
+  {
+    "id": 308,
+    "question": "What is the use of the following tool",
+    "type": "single",
+    "options": [
+      "Surface grinding",
+      "Pipe cutting",
+      "Drilling holes",
+      "For polishing brass parts."
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_308_1.webp"
+    ]
+  },
+  {
+    "id": 309,
+    "question": "You can use the following tool for lifting heavy parts",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_309_1.webp"
+    ]
+  },
+  {
+    "id": 310,
+    "question": "You CANNOT the following tool for Driving screws",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_310_1.webp"
+    ]
+  },
+  {
+    "id": 311,
+    "question": "The following tool is called socket spanner set",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_311_1.webp"
+    ]
+  },
+  {
+    "id": 312,
+    "question": "Which of the following are types of chisels (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Flat",
+      "Diamond point",
+      "Cross cut",
+      "Round nose",
+      "Ball peen",
+      "Half Round"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 313,
+    "question": "Which of the following are --Types of files (Select more than one answer)",
+    "type": "multi",
+    "options": [
+      "Flat-Bastard",
+      "Second cut",
+      "Fine cut",
+      "Triangular",
+      "Needle",
+      "Open ended",
+      "Cross cut"
+    ],
+    "answers": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ],
+    "images": []
+  },
+  {
+    "id": 314,
+    "question": "What is the name of the following tool",
+    "type": "single",
+    "options": [
+      "Double end open spanner",
+      "Double end offset ring spanner",
+      "Pneumatic spanner",
+      "Straight ring spanner"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_314_1.webp"
+    ]
+  },
+  {
+    "id": 315,
+    "question": "TAP is used to make internal threads inside a drilled hole",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 316,
+    "question": "A DIE can be is used to make threads on a pipe",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 317,
+    "question": "You must wear safety hand gloves and safety goggles while using chipping hammer",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 318,
+    "question": "Identify the following tool",
+    "type": "single",
+    "options": [
+      "Double end open jaw spanner",
+      "Screw spanner",
+      "Crowfoot open end spanner",
+      "Pipe wrench"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_318_1.webp"
+    ]
+  },
+  {
+    "id": 319,
+    "question": "\"Safety Helmet\" is utilized to protect______________",
+    "type": "single",
+    "options": [
+      "Hands",
+      "Head",
+      "Nose & mouth, Face",
+      "Body"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 320,
+    "question": "\"Safety Goggles\" are utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Eyes",
+      "Feet",
+      "Nose & mouth, Face",
+      "Body"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  }
+]

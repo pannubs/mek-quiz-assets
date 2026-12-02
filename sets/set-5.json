@@ -1,0 +1,603 @@
+[
+  {
+    "id": 161,
+    "question": "Which of the following is bottom most part of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Exhaust valve",
+      "Connecting Rod",
+      "Turbo charger",
+      "Piston"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 162,
+    "question": "What Maintenance task should be carried out on Diesel Generator Engine?",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Cleaning, varnishing, baking and insulation check"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 163,
+    "question": "The lower most ring on a diesel engine piston is called",
+    "type": "single",
+    "options": [
+      "Oil scraper ring",
+      "Split ring",
+      "Compression ring",
+      "Pressure ring"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 164,
+    "question": "Cylinder Head in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Stays in place",
+      "Oscillates",
+      "Moves up and down",
+      "Rotates in place"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 165,
+    "question": "Main Fire Pump is located",
+    "type": "single",
+    "options": [
+      "In the Steering flat",
+      "At the fire station",
+      "In the Engine Room",
+      "On main deck"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 166,
+    "question": "Air starting valve in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Oscillates",
+      "Moves up and down",
+      "Moves from side to side",
+      "Opens only at engine starting"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 167,
+    "question": "Generator engine on board ships is started using",
+    "type": "single",
+    "options": [
+      "Hydraulic Oil Motors / Pressure",
+      "Compressed air",
+      "Air compressor",
+      "Turbo generator"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 168,
+    "question": "An engine is a device that converts?",
+    "type": "single",
+    "options": [
+      "Heat energy to mechanical energy",
+      "Electrical energy to mechanical energy",
+      "Kinetic energy to heat energy",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 169,
+    "question": "In a diesel engine the controlled explosion take place before the end of ______ stroke?",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Exhaust",
+      "Compression",
+      "Power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 170,
+    "question": "Fuel Injector most related to?",
+    "type": "single",
+    "options": [
+      "Exhaust gas",
+      "Starting air",
+      "Fuel injection pump",
+      "Fuel feed pump"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 171,
+    "question": "Turbo alternator is a generator",
+    "type": "single",
+    "options": [
+      "Operated on fuel driven by auxiliary engine",
+      "Operated on steam produced from waste heat of main engine exhaust gases",
+      "Operated by Main Engine by means of gears and couplings on the main propulsion shaft",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 172,
+    "question": "One stroke equals to piston movement?",
+    "type": "single",
+    "options": [
+      "90 degree",
+      "120 degree",
+      "180 degree",
+      "270 degree"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 173,
+    "question": "Expansion tank provided in the",
+    "type": "single",
+    "options": [
+      "Jacket cooling water system",
+      "Fuel oil system",
+      "Lubricating oil system",
+      "Propulsion system"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 174,
+    "question": "What is the use of expansion tank?",
+    "type": "single",
+    "options": [
+      "To charge the loss of water/coolant",
+      "Make up the loss of water/coolant",
+      "Give place for expansion of water/coolant",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 175,
+    "question": "What you understand by scavenging?",
+    "type": "single",
+    "options": [
+      "Removal of waste gas by fresh charge",
+      "Removal of Charge air through air intake",
+      "Supply of fuel in combustion chamber",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 176,
+    "question": "Where fuel burned inside the engine?",
+    "type": "single",
+    "options": [
+      "Combustion chamber",
+      "BDC",
+      "Crank case",
+      "Cylinder head."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 177,
+    "question": "Identify the safety device fitted on main engine?",
+    "type": "single",
+    "options": [
+      "Oil mist detector",
+      "Over speed trip",
+      "Crankcase relief valve",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 178,
+    "question": "Identify the parts of cylinder head of an engine?",
+    "type": "single",
+    "options": [
+      "Cam shaft",
+      "Crank shaft",
+      "Gudgeon pin",
+      "None of the above."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 179,
+    "question": "The main engine lubricating oil pressure shows in?",
+    "type": "single",
+    "options": [
+      "Thermometer",
+      "Compound gauge",
+      "Pressure gauge",
+      "Vacuum gauge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 180,
+    "question": "Turbo-charger bearing lubrication",
+    "type": "single",
+    "options": [
+      "Have their own sump on blower and turbine side",
+      "Sump is in different location",
+      "Separate lubrication system",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 181,
+    "question": "In a diesel engine, in which stroke fuel and air mixture burn and expand",
+    "type": "single",
+    "options": [
+      "Compression",
+      "Power",
+      "Exhaust",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 182,
+    "question": "Auxiliary engine cannot be used for?",
+    "type": "single",
+    "options": [
+      "Power Generation",
+      "Driving Cargo pump",
+      "Driving Large compressor",
+      "Shaft generators"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 183,
+    "question": "Main engine cannot be used for?",
+    "type": "single",
+    "options": [
+      "Shaft generators",
+      "Driving propellers",
+      "Turbo generators",
+      "Main propeller shaft"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 184,
+    "question": ".Fuel is injected",
+    "type": "single",
+    "options": [
+      "Just before TDC in compression stroke",
+      "When piston reached TDC in Power stroke",
+      "When both intake valve and exhaust valve closed",
+      "All of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 185,
+    "question": "The Main Engine lubricating oil system has?",
+    "type": "single",
+    "options": [
+      "Gear driven pump",
+      "Duplex Filter",
+      "Oil Cooler",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 186,
+    "question": "The Main engine Fuel Supply system has?",
+    "type": "single",
+    "options": [
+      "Fuel Oil supply tank",
+      "Fuel heater",
+      "Diesel Oil service tank",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 187,
+    "question": "Scavenging in diesel engine means",
+    "type": "single",
+    "options": [
+      "Fresh air entering and removing of combustion products",
+      "Supply more pressure to get more power",
+      "Supply fuel and get power",
+      "None of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 188,
+    "question": "Why water is most preferred cooling medium for engine cooling system as compared to air and oil?",
+    "type": "single",
+    "options": [
+      "Low specific heat per unit volume of fluid",
+      "Higher specific heat per unit volume of fluid",
+      "Higher unit volume per specific heat of fluid",
+      "None of the above."
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 189,
+    "question": "Why it is essential to maintain temperature within the operating range for machinery?",
+    "type": "single",
+    "options": [
+      "Prevent undue expansion",
+      "Reduce friction",
+      "Maintain efficiency",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 190,
+    "question": "Reducing friction between moving parts in contact, cooling, cleaning and protecting components against corrosion are the basic function of?",
+    "type": "single",
+    "options": [
+      "Freshwater system",
+      "Sea water system",
+      "Lubricating oil system",
+      "Fuel oil system"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 191,
+    "question": "Which is acting as an insulating film between cylinder wall and hot gases?",
+    "type": "single",
+    "options": [
+      "Cam shaft lubrication",
+      "Gear lubrication",
+      "Crankcase lubrication",
+      "Cylinder lubrication"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 192,
+    "question": "The function of main engine CAM shaft is to operate?",
+    "type": "single",
+    "options": [
+      "Fuel injection pump",
+      "Exhaust valve",
+      "Air starting distributer /Pilot air valve",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 193,
+    "question": "The main engine cylinder lubrication",
+    "type": "single",
+    "options": [
+      "Reduce friction between piston ring and liner",
+      "Neutralizes acidic condition from combustion products",
+      "Act as insulating film between cylinder and hot gases",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 194,
+    "question": "Function of Seawater system in main engine is?",
+    "type": "single",
+    "options": [
+      "Cool charge air before enter cylinder",
+      "Cool J/W in Jacket water cooler",
+      "Cool Lubricating oil in Lub oil cooler",
+      "All of the above."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 195,
+    "question": "The fuel supplied to engine needs to be clean and at appropriate viscosity & pressure to achieve?",
+    "type": "single",
+    "options": [
+      "Mixing and burning",
+      "Atomization and Penetration",
+      "Increase density and quantity",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 196,
+    "question": "Crankcase relief doors to limit damage in case of",
+    "type": "single",
+    "options": [
+      "Crankcase explosions",
+      "Staring air line explosion",
+      "Scavenge fire",
+      "Cylinder head overpressure"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 197,
+    "question": "The function of the Air charging system is supply?",
+    "type": "single",
+    "options": [
+      "Air to crank case",
+      "Air to cylinders",
+      "Air to J/W cooler",
+      "Air to turbocharger"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 198,
+    "question": "To drive camshaft in relation to crankshaft ___________ used",
+    "type": "multi",
+    "options": [
+      "Gear drive",
+      "Chain Drive",
+      "No drive",
+      "Hydraulic drive"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 199,
+    "question": "Learning becomes permanent only by:",
+    "type": "single",
+    "options": [
+      "Practice",
+      "Reading",
+      "Use of Senses",
+      "Asking Q. s"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 200,
+    "question": "What is important for studying?",
+    "type": "single",
+    "options": [
+      "Good teacher",
+      "Proper techniques for studying",
+      "Reading speed",
+      "Self - Discipline"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  }
+]

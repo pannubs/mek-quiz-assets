@@ -1,0 +1,593 @@
+[
+  {
+    "id": 201,
+    "question": "On the day of exam, one should reach the exam center______ before exam",
+    "type": "single",
+    "options": [
+      "30 minutes",
+      "15 minutes",
+      "5 minutes",
+      "1 hour"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 202,
+    "question": "Before starting writing in the exam, one should",
+    "type": "single",
+    "options": [
+      "Read the instructions properly",
+      "Just start writing",
+      "Ask Q. to invigilator",
+      "Write the name and roll no. in answer"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 203,
+    "question": "K-S-A-V stands for",
+    "type": "single",
+    "options": [
+      "Knowledge, Skills, Attitude, Values",
+      "Knowledge, Style, Attitude, Values",
+      "Knowledge, Skills, Aptitude, Values",
+      "Knowledge, Seamanship, Altitude, Values"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 204,
+    "question": "While studying for examination, one should",
+    "type": "single",
+    "options": [
+      "Highlight the main points in the Book",
+      "Read very carefully",
+      "Try to understand the matter",
+      "Memories everything"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 205,
+    "question": "Skill is an ability gained by",
+    "type": "single",
+    "options": [
+      "Practicing or learning",
+      "Responding well",
+      "Dominating",
+      "Cooperating with others"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 206,
+    "question": "The ability to learn by practice is called",
+    "type": "single",
+    "options": [
+      "Skill",
+      "Knowledge",
+      "Attitude",
+      "Values"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 207,
+    "question": "Non- Verbal modes of communication are",
+    "type": "single",
+    "options": [
+      "Symbols",
+      "Words",
+      "Channel",
+      "Speech"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 208,
+    "question": "One of the most important practice while talking to a person is to",
+    "type": "single",
+    "options": [
+      "Maintain eye contact",
+      "Stand very close to the person",
+      "Hold hands",
+      "Speak politely"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 209,
+    "question": "We communicate to",
+    "type": "single",
+    "options": [
+      "Receive information",
+      "Send and receive information",
+      "Send information",
+      "Please others"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 210,
+    "question": "One of the internal barriers to communication is",
+    "type": "single",
+    "options": [
+      "Ego",
+      "Noise",
+      "Time",
+      "Distraction"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 211,
+    "question": "Barriers to communication",
+    "type": "single",
+    "options": [
+      "Create problems in communication",
+      "Make the communication better",
+      "Do not influence communication",
+      "Are essential for communication"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 212,
+    "question": "Sending information is the opposite of",
+    "type": "single",
+    "options": [
+      "Action",
+      "Transmitting information",
+      "Receiving information",
+      "Encoding message"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 213,
+    "question": "Communication can be done",
+    "type": "single",
+    "options": [
+      "Verbally",
+      "Non Verbally",
+      "Both verbally and non- verbally",
+      "By self - expression"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 214,
+    "question": "Showing anger through facial expressions is an example of",
+    "type": "single",
+    "options": [
+      "Verbal Communication",
+      "Non – Verbal Communication",
+      "Mode of communication",
+      "Receiving communication"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 215,
+    "question": "Telephone is an example of",
+    "type": "single",
+    "options": [
+      "Sender",
+      "Channel of communication",
+      "Receiver",
+      "Barrier in communication"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 216,
+    "question": "Who is more important in communication process?",
+    "type": "single",
+    "options": [
+      "Sender",
+      "Receiver",
+      "People",
+      "Self"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 217,
+    "question": "Which of the following is NOT a communication skill?",
+    "type": "single",
+    "options": [
+      "Writing",
+      "Teaming",
+      "Reading",
+      "Speaking"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 218,
+    "question": "To \"manage\" means to deal with",
+    "type": "single",
+    "options": [
+      "Situations properly",
+      "Situations",
+      "Bad situations",
+      "All situations happily"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 219,
+    "question": "While doing work, priority should be to",
+    "type": "single",
+    "options": [
+      "Most urgent work",
+      "Most important and urgent work",
+      "Most important work",
+      "Needs of others"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 220,
+    "question": "Stress is a _________ strain",
+    "type": "single",
+    "options": [
+      "Physical",
+      "Emotional",
+      "Mental",
+      "Social"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 221,
+    "question": "The PHYSICAL symptom of stress is",
+    "type": "single",
+    "options": [
+      "Tension",
+      "Sweating hands",
+      "Trouble sleeping",
+      "Inability to concentrate"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 222,
+    "question": "If stressed with some work, one should",
+    "type": "single",
+    "options": [
+      "Give up",
+      "Leave it for some time",
+      "Keep doing it till it is complete",
+      "Tell someone else to do it"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 223,
+    "question": "In a team, to achieve a goal is the responsibility of",
+    "type": "single",
+    "options": [
+      "An individual",
+      "The leader",
+      "All team members",
+      "Management"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 224,
+    "question": "Which of the following is required for success of a project?",
+    "type": "single",
+    "options": [
+      "Personal gain",
+      "Politics",
+      "Lots of money",
+      "Purpose and Goal"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 225,
+    "question": "Which of the following is a NOT a quality of a good leader:",
+    "type": "single",
+    "options": [
+      "Dedication",
+      "Inspiring",
+      "Demanding",
+      "Forward looking"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 226,
+    "question": "Which of the following is unethical? Being:",
+    "type": "single",
+    "options": [
+      "Honest",
+      "Cooperative",
+      "Arrogant",
+      "Punctual"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 227,
+    "question": "Being ethical is important for",
+    "type": "single",
+    "options": [
+      "Office life",
+      "Personal life",
+      "Both office and personal life",
+      "Avoiding conflict"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 228,
+    "question": "For good relationship with others:",
+    "type": "single",
+    "options": [
+      "The two most important words: Thank you",
+      "The one most important word: You",
+      "The least important word: We",
+      "The best words are: You are wrong."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 229,
+    "question": "CPU stands for",
+    "type": "single",
+    "options": [
+      "Central processing unit",
+      "Central process unit",
+      "Computer processing unit",
+      "Computer program unit"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 230,
+    "question": "Which of the following works like a brain of a computer",
+    "type": "single",
+    "options": [
+      "Key Board",
+      "Monitor",
+      "CPU",
+      "Optical Mouse"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 231,
+    "question": "Printer is a",
+    "type": "single",
+    "options": [
+      "Peripheral",
+      "CD-ROM Drive",
+      "Monitor",
+      "Memory"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 232,
+    "question": "Identify the type of ship",
+    "type": "single",
+    "options": [
+      "Crude oil tanker",
+      "RO ship",
+      "Passenger ship",
+      "Bulk carrier"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_232_1.webp"
+    ]
+  },
+  {
+    "id": 233,
+    "question": "CPU is __________________________",
+    "type": "single",
+    "options": [
+      "Used to point objects on the monitor",
+      "Data can be written and rewritten on the CD",
+      "Like a type-writer ; communicates with computer",
+      "The brain of the computer"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 234,
+    "question": "Keyboard is like a TV",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 235,
+    "question": "Non Verbal communication is speaking out aloud",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 236,
+    "question": "Lack of confidence is an Internal barrier to communication.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 237,
+    "question": "Self expression is NOT the need for communication",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 238,
+    "question": "Verbal communication means Speaking",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 239,
+    "question": "Select the duties of a Deck rating",
+    "type": "single",
+    "options": [
+      "General upkeep an cleaning of deck area, holds and tanks",
+      "Monitor engine, machinery and equipment indicators and report abnormalities to ship engineer officer on watch",
+      "Keep lookout on bridge, gangway and security watch",
+      "Steer ship under the direction of the officer on watch",
+      "Lubricate moving parts of engines, machinery and equipments."
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 240,
+    "question": "Freeboard is measured on the shipside, as the vertical distance between the main Deck and waterline",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  }
+]

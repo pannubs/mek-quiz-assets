@@ -1,0 +1,619 @@
+[
+  {
+    "id": 361,
+    "question": "Most common use of Globe valve is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Steam line",
+      "Gauge glass",
+      "Ballast line"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 362,
+    "question": "Quick Closing Valves are fitted on",
+    "type": "single",
+    "options": [
+      "Ballast tanks",
+      "Air Bottles",
+      "Fuel tanks",
+      "Generator engine"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 363,
+    "question": "\"CAM OPERATED\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Globe Valve",
+      "Safety Valve",
+      "Exhaust Valve",
+      "Gate Valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 364,
+    "question": "Waste material generated during maintenance work are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Dirty water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 365,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "five way cock",
+      "two way cock",
+      "four way cock",
+      "three way cock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_365_1.webp"
+    ]
+  },
+  {
+    "id": 366,
+    "question": "The empty space provided for fixing gland in valve is called",
+    "type": "multi",
+    "options": [
+      "Gland packing",
+      "Yoke bush",
+      "stuffing box",
+      "gland extractor"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 367,
+    "question": "The Function of \"FILTER\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 368,
+    "question": "Function of thermostat in hot water supply system is to",
+    "type": "single",
+    "options": [
+      "Maintain pressure",
+      "Maintain temperature",
+      "Maintain level",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 369,
+    "question": "What joint material is used in S.W line",
+    "type": "single",
+    "options": [
+      "Felt",
+      "Thermal Material",
+      "Rubber",
+      "Sponge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 370,
+    "question": "To prevent leakage between two joining flanges we use,",
+    "type": "single",
+    "options": [
+      "Gland packing",
+      "Gasket",
+      "Dr. Fixit",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 371,
+    "question": "What Maintenance task should be carried out on Filters",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Cleaning, varnishing, baking and insulation check",
+      "Basket cleaning & wire mesh inspection",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 372,
+    "question": "The word 'auxiliary' means giving assistance or support, aiding, helping",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 373,
+    "question": "All systems and machinery aiding the main engine or propulsion gear to perform its function could be grouped together as",
+    "type": "single",
+    "options": [
+      "Auxiliary",
+      "Machinery",
+      "Piping",
+      "System"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 374,
+    "question": "Pump is a Auxiliary machinery",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 375,
+    "question": "Valve is a auxiliary machinery",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 376,
+    "question": "________ are the most important of any system that has to deal with flow of fluids",
+    "type": "single",
+    "options": [
+      "Valves",
+      "Boiler",
+      "Filter",
+      "Cooler"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 377,
+    "question": "Basic requirement in a system is Not to control the flow to achieve required functions",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 378,
+    "question": "Before opening any valve or Cock, must check",
+    "type": "single",
+    "options": [
+      "Direction of flow",
+      "Level",
+      "Rotation",
+      "Flow rate"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 379,
+    "question": "Function of valve is",
+    "type": "single",
+    "options": [
+      "Not to Direct flow in desired directions",
+      "with other devices maintain pressure or level, or temperature.",
+      "Not to Vary the amount of flow;",
+      "Not to Allow flow only in one direction"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 380,
+    "question": "Flow control or interruption is done in cocks by not rotating the plug",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 381,
+    "question": "Valves are designed and incorporated in a system to achieve one or more functions, that are",
+    "type": "multi",
+    "options": [
+      "Allow flow only in one direction",
+      "Vary the amount of flow;",
+      "with other devices maintain pressure or level, or temperature.",
+      "Direct flow in desired directions",
+      "Stop or allow flow"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 382,
+    "question": "Globe valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 383,
+    "question": "Gate valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 384,
+    "question": "Cock ( ball or tapered type) is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 385,
+    "question": "Butterfly valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 386,
+    "question": "Check valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 387,
+    "question": "Spring loaded valve is to",
+    "type": "single",
+    "options": [
+      "vary flow accurately",
+      "allow or stop flow",
+      "allow or stop flow, where quick shut off is required",
+      "allow, stop, or vary flow usually involving low pressure",
+      "prevent back flow",
+      "Relieve pressure or vacuum, remote shutoff or open"
+    ],
+    "answers": [
+      5
+    ],
+    "images": []
+  },
+  {
+    "id": 388,
+    "question": "Diaphragm valve is to",
+    "type": "single",
+    "options": [
+      "allow , stop, or vary flow",
+      "direct flow",
+      "Electrically operated remote shut off or open",
+      "Relieve pressure"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 389,
+    "question": "Type of Check valve (More than one answer)",
+    "type": "multi",
+    "options": [
+      "Lift",
+      "Swing",
+      "Spring",
+      "Ball",
+      "Solenoid"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 390,
+    "question": "Pilot valve is to",
+    "type": "single",
+    "options": [
+      "allow , stop, or vary flow",
+      "direct flow",
+      "Electrically operated remote shut off or open",
+      "Relieve pressure"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 391,
+    "question": "Another commonly used name of Gate valve is",
+    "type": "single",
+    "options": [
+      "Sluice valve",
+      "Globe Valve",
+      "Pilot valve",
+      "Cock valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 392,
+    "question": "Gate valve has advantage over the globe valve for straight flow characteristic",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 393,
+    "question": "Swing valve also known as",
+    "type": "single",
+    "options": [
+      "Storm Valve",
+      "Check valve",
+      "Ball valve",
+      "Globe valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 394,
+    "question": "Identify the picture",
+    "type": "single",
+    "options": [
+      "Quick closing valve",
+      "Solenoid valve",
+      "Pilot valve",
+      "Spring valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_394_1.webp"
+    ]
+  },
+  {
+    "id": 395,
+    "question": "What is to be checked on a running Pump, during watch.",
+    "type": "single",
+    "options": [
+      "Oil coming out of water side",
+      "Discharge pressure of liquid",
+      "Exhaust temperature",
+      "Steering angle"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 396,
+    "question": "What is to be checked on a running Oil Transfer Pump, during watch.",
+    "type": "single",
+    "options": [
+      "Oil coming out of water side",
+      "Level in the tank",
+      "Water level",
+      "Weather conditions"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 397,
+    "question": "While keeping a watch what will you check on a pump that is in operation",
+    "type": "single",
+    "options": [
+      "Line Valves are Open",
+      "Suction and discharge pressure",
+      "Temperature of liquid",
+      "Speed"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 398,
+    "question": "While bunkering is going on, what will be the most important thing to monitor",
+    "type": "single",
+    "options": [
+      "Oil sounding in the tank being filled",
+      "Oil sample is being taken",
+      "Temperature of oil being supplied",
+      "Oil sounding in bunker barge"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 399,
+    "question": "The Function of a pumps is to",
+    "type": "single",
+    "options": [
+      "Trap solid particles",
+      "Separate solid and liquids",
+      "Pressurize air or gases",
+      "Pressurize liquids"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 400,
+    "question": "During operation, the inner parts of a centrifugal pump",
+    "type": "single",
+    "options": [
+      "Rotates",
+      "Reciprocates",
+      "Oscillates",
+      "Remain stationary"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  }
+]

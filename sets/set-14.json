@@ -1,0 +1,607 @@
+[
+  {
+    "id": 521,
+    "question": "An internal combustion engine the combustion that occurs within the cylinders produces energy and this energy moves the parts of the engine that drives the equipment.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 522,
+    "question": "An engine uses both reciprocating motion and rotary motion to transmit energy",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 523,
+    "question": "Four main parts of an engine are, a cylinder, a piston, a connecting rod, and a-crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 524,
+    "question": "An internal combustion engine is any engine in which fuel is not burned within its cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 525,
+    "question": "Internal Combustion Engines are of mainly ____ types",
+    "type": "multi",
+    "options": [
+      "Spark Ignition",
+      "Compression Ignition",
+      "Fuel Ignition",
+      "Gas Ignition"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 526,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly ___________ degree",
+    "type": "single",
+    "options": [
+      "90",
+      "180",
+      "160",
+      "360"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 527,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly one half of a revolution",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 528,
+    "question": "As the piston moves from top to bottom or from bottom to top, the crankshaft rotates exactly 360 degree",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 529,
+    "question": "Each movement of the piston from top to bottorn or from bottom to top is called a stroke",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 530,
+    "question": "Each movement of the piston from top to bottorn or from bottom to top is called a _______",
+    "type": "single",
+    "options": [
+      "Stroke",
+      "TDC",
+      "BDC",
+      "Intake",
+      "Compression"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 531,
+    "question": "Air enters into the cylinder as the piston moves from TDC towards BDC. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 532,
+    "question": "Air is compressed as the piston moves from BDC towards TDC & temperature rises. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 533,
+    "question": "Just before the TDC Fuel is injected at high pressure and it ignites. Pressure and temperature increases further and pushes the piston. This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 534,
+    "question": "Fresh air starts entering and the burnt gases are removed from the cylinder, This stroke is called",
+    "type": "single",
+    "options": [
+      "Intake",
+      "Compression",
+      "Ignition and Power",
+      "Scavenge and Exhaust:"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 535,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 536,
+    "question": "Two - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 537,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down. A cycle occurs during two revolutions of the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 538,
+    "question": "Four - Stroke Cycle - there are four strokes of the piston in each cycle: two up and two down. A cycle occurs during one revolutions of the crankshaft.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 539,
+    "question": "Turbo-alternator is a generator , operating on steam produced from waste heat of main engine exhaust gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 540,
+    "question": "Shaft-generators driven by the main engine.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 541,
+    "question": "Due to much higher specific heat per unit volume of fluidas compared to oil and air, water is the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 542,
+    "question": "Due to much higher specific heat per unit volume of fluid ____________ is the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "Air",
+      "Water",
+      "Oil",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 543,
+    "question": "Due to much higher specific heat per unit volume of fluid as compared to oil and air, water is not the most preferred medium for cooling.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 544,
+    "question": "Advantages of using water against oil for cooling are",
+    "type": "multi",
+    "options": [
+      "Not costly",
+      "Easily available",
+      "Can be Heated to higher temperature",
+      "Much higher specific heat per unit volume of fluid"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 545,
+    "question": "Cylinder lubrication oil reduces frictional resistance between piston rings and liners, neutralises acidic conditions created by the products of combustions, and act as an insulting film between cylinder wall and hot gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 546,
+    "question": "Cylinder lubrication oil not reduces frictional resistance between piston rings and liners, neutralises acidic conditions created by the products of combustions, and act as an insulting film between cylinder wall and hot gases.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 547,
+    "question": "Function of the camshaft is to operate fuel pumps for each unit, operate exhaust valves, and it may operate ___________ for starting the engine.",
+    "type": "single",
+    "options": [
+      "Pilot air valve",
+      "Fuel injector",
+      "Indicator cock",
+      "Inlet valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 548,
+    "question": "Function of the camshaft is to operate ______",
+    "type": "multi",
+    "options": [
+      "Fuel pumps",
+      "Exhaust valve",
+      "Pilot Air valve",
+      "Fuel Injector",
+      "Indicator cock"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 549,
+    "question": "Functions of ___________ are: reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "single",
+    "options": [
+      "Lubricating oil",
+      "Fuel oil",
+      "Cooling water",
+      "Turbocharger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 550,
+    "question": "Functions of lubricating oil are: Not reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 551,
+    "question": "Functions of lubricating oil are: reducing friction between moving parts in contact, cooling, cleaning, and protecting components against corrosion.",
+    "type": "multi",
+    "options": [
+      "reducing friction",
+      "Cooling",
+      "Cleaning",
+      "Protecting corrosion"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 552,
+    "question": "Crank case lubricating oil is used for lubricating",
+    "type": "single",
+    "options": [
+      "Main bearing",
+      "Cylinder liner",
+      "Fuel pump",
+      "Cooling water pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 553,
+    "question": "Supplying air at pressure higher than atmospheric pressure increases it density and allows for more efficient combustion of greater quantity of fuel within the same volumetric space in the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 554,
+    "question": "Supplying air at pressure lower than atmospheric pressure increases it density and allows for more efficient combustion of greater quantity of fuel within the same volumetric space in the cylinder.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 555,
+    "question": "Function of Sea Water Cooling system is mainly to cool",
+    "type": "multi",
+    "options": [
+      "Charge air",
+      "Jacket cooling water",
+      "Lubricating oil",
+      "Cylinder liner",
+      "Piston"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 556,
+    "question": "Function of the air charging system is to supply air to the cylinders.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 557,
+    "question": "The charge air entering the cylinders first scavenge and fill up the space with fresh air. The efficiency of the system has to be such that all exhaust gases are removed and the cylinder gets charged at pressure higher than the atmospheric is called (supercharging).",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 558,
+    "question": "The charge air entering the cylinders first scavenge and fill up the space with fresh air. The efficiency of the system has to be such that all exhaust gases are removed and the cylinder gets charged at pressure higher than the atmospheric is called__________",
+    "type": "single",
+    "options": [
+      "Supercharging",
+      "Turbo charging",
+      "Undercharging",
+      "All of the above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 559,
+    "question": "Crankcase relief door is to limit damage in case of crankcase explosion",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 560,
+    "question": "Crankcase relief door is Not to limit damage in case of crankcase explosion",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 561,
+    "question": "Over speed trip in case engine tends to go beyond the set limits",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 562,
+    "question": "Oil mist detector is to detect the oil mist concentration with in the crankcase",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 563,
+    "question": "Oil mist detector is not to detect the oil mist concentration with in the crankcase",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  }
+]

@@ -1,0 +1,694 @@
+[
+  {
+    "id": 81,
+    "question": "The Given picture is of a :",
+    "type": "single",
+    "options": [
+      "Pyrometer",
+      "Level Gauge",
+      "Scoop Thermometer",
+      "Sight Glass"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_81_1.webp"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Identify Lathe Tools 6,7,8 & 9 from the following diagram",
+    "type": "multi",
+    "options": [
+      "Round Nose Turning",
+      "Grooving",
+      "Threading Acme",
+      "Right Hand Roughing",
+      "Left Hand Facing",
+      "Right Hand Facing",
+      "Right Hand Finishing",
+      "Threading"
+    ],
+    "answers": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "images": [
+      "images/q_82_1.webp"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Identify the item in the following picture:",
+    "type": "single",
+    "options": [
+      "Mechanical Form Type Extinguisher",
+      "Dry Powder Type Extinguisher",
+      "CO2 Extinguisher",
+      "Form Type Extinguisher"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_83_1.webp"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Identify the machinery in the following picture:",
+    "type": "single",
+    "options": [
+      "Cargo Oil pump turbine",
+      "Air Compressor",
+      "Ballast pump",
+      "Auxiliary Engine"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_84_1.webp"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Cylinder head platform",
+      "Engine room",
+      "Pipe Tunnels",
+      "Engine control room"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_85_1.webp"
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Emergency Escape",
+      "Platform",
+      "Crankcase",
+      "Soot Blowing"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_86_1.webp"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Cotter Pin",
+      "Bolt",
+      "Square Head Bolt",
+      "Hexagon Head Bolt"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_87_1.webp"
+    ]
+  },
+  {
+    "id": 88,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Cotter Pin",
+      "Bolt",
+      "Square Head Bolt",
+      "Hexagon Head Bolt"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_87_1.webp"
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Left",
+      "Right",
+      "Forward",
+      "Reverse"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_89_1.webp"
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Thickness",
+      "Length",
+      "Diameter",
+      "Thread"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_90_1.webp"
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Washer",
+      "Plain washer",
+      "Toothed Lock washer",
+      "Spring washer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_91_1.webp"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "Identify the thread from Picture A",
+    "type": "single",
+    "options": [
+      "Pitch",
+      "Fine",
+      "Coarse",
+      "Rough"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_92_1.webp"
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Identify the thread from Picture B",
+    "type": "single",
+    "options": [
+      "Pitch",
+      "Fine",
+      "Coarse",
+      "Rough"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_92_1.webp"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Nut",
+      "Bolt",
+      "Fix Nut",
+      "Jam Nut"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_94_1.webp"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Identify the Parts/ Picture C",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "Identify the Parts/ Picture D",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Slotted",
+      "Hex plain",
+      "Castle",
+      "Wing",
+      "Lock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_95_1.webp"
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Identify the Nut from the Picture A",
+    "type": "single",
+    "options": [
+      "Castle nut",
+      "Slotted Nut",
+      "Plain Nut",
+      "Flanged Nut"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_100_1.webp"
+    ]
+  },
+  {
+    "id": 101,
+    "question": "Identify the Nut from the Picture B",
+    "type": "single",
+    "options": [
+      "Castle nut",
+      "Slotted Nut",
+      "Plain Nut",
+      "Flanged Nut"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_100_1.webp"
+    ]
+  },
+  {
+    "id": 102,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Cotter pin",
+      "Pin",
+      "Tapper pin",
+      "Straight pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_102_1.webp"
+    ]
+  },
+  {
+    "id": 103,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Spring locking pin",
+      "Slotted pin",
+      "Split Pin",
+      "Cotter pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_103_1.webp"
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Identify the tool ?",
+    "type": "single",
+    "options": [
+      "Nose Pliers",
+      "Snap ring",
+      "Bend pliers",
+      "Cotter pin"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_104_1.webp"
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Identify the part ?",
+    "type": "single",
+    "options": [
+      "Nose Plier",
+      "Snap ring",
+      "Bend plier",
+      "Cotter pin"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_104_1.webp"
+    ]
+  },
+  {
+    "id": 106,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Two legged",
+      "Four legged",
+      "Three legged",
+      "Single legged"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_106_1.webp"
+    ]
+  },
+  {
+    "id": 107,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Two legged",
+      "Four legged",
+      "Puller",
+      "Three legged"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_107_1.webp"
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Lock Nut",
+      "Plain Nut",
+      "Hexagon nut",
+      "Castle nut"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_108_1.webp"
+    ]
+  },
+  {
+    "id": 109,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Striking wrench",
+      "Pipe wrench",
+      "Crow foot spanner",
+      "Hammering spanner"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_109_1.webp"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Plain washer",
+      "Spring washer",
+      "Lock washer",
+      "Snap ring"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_110_1.webp"
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Lock washer",
+      "Spring washer",
+      "Plain washer",
+      "Plate washer"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_111_1.webp"
+    ]
+  },
+  {
+    "id": 112,
+    "question": "Identify the Parts/ Picture B",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 114,
+    "question": "Identify the Parts/ Picture D",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 115,
+    "question": "Identify the Parts/ Picture C",
+    "type": "single",
+    "options": [
+      "Internal prong type",
+      "Internal hole type",
+      "External hole type",
+      "External 'E' type"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_112_1.webp"
+    ]
+  },
+  {
+    "id": 116,
+    "question": "Identify the Action from the Picture",
+    "type": "single",
+    "options": [
+      "Drilling",
+      "Reaming",
+      "Stud removel",
+      "Hole making"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Identify the Picture A",
+    "type": "single",
+    "options": [
+      "Drill",
+      "Remer",
+      "Stud removel",
+      "Stud extractor"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 118,
+    "question": "Identify the Picture B",
+    "type": "single",
+    "options": [
+      "Drill",
+      "Reamer",
+      "Stud removel",
+      "Stud removing tool"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_116_1.webp"
+    ]
+  },
+  {
+    "id": 119,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Key",
+      "Lock key",
+      "Woodruff key",
+      "Straight slot"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_119_1.webp"
+    ]
+  },
+  {
+    "id": 120,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Piston ring",
+      "Lock ring",
+      "Snap ring",
+      "Lockwire"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_120_1.webp"
+    ]
+  }
+]

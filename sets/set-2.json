@@ -1,0 +1,670 @@
+[
+  {
+    "id": 41,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Respirator",
+      "Filter",
+      "Cover",
+      "Filter respirator"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_41_1.webp"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Needle gun",
+      "Pneumatic gun",
+      "Hand gun",
+      "Spray gun"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_42_1.webp"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Identify the given picture.",
+    "type": "single",
+    "options": [
+      "Filter guard",
+      "Dust respirator",
+      "Filter",
+      "All of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_43_1.webp"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_44_1.webp"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_45_1.webp"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_46_1.webp"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Cracking",
+      "Peeling",
+      "Crawling",
+      "Blistering"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_47_1.webp"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Skinning",
+      "Peeling",
+      "Sagging",
+      "Wrinkling"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_48_1.webp"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Identify the given picture- painting defects",
+    "type": "single",
+    "options": [
+      "Skinning",
+      "Peeling",
+      "Sagging",
+      "Wrinkling"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_49_1.webp"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Formation of skin over the paint is known as",
+    "type": "single",
+    "options": [
+      "Wrinkling",
+      "Skinning",
+      "Dulling",
+      "Slow drying"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 51,
+    "question": "White paint turn in to cream colour is called",
+    "type": "single",
+    "options": [
+      "Wrinkling",
+      "Skinning",
+      "Dulling",
+      "Yellowing"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 52,
+    "question": "Common spraying defects in spray painting",
+    "type": "single",
+    "options": [
+      "Orange peel",
+      "Pinholes",
+      "Blushing",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 53,
+    "question": "The purpose of painting is to provide",
+    "type": "single",
+    "options": [
+      "Airtight/watertight coating",
+      "Prevent Rusting",
+      "Prevent Corroding",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 54,
+    "question": "Primer provide a good base for the",
+    "type": "single",
+    "options": [
+      "finish coat of paint",
+      "Undercoat",
+      "steel",
+      "Surface"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 55,
+    "question": "Boot topping paint is applied to the shipside in the region of the",
+    "type": "single",
+    "options": [
+      "Hull",
+      "Weather deck",
+      "Engine room",
+      "Water line"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 56,
+    "question": "First coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 57,
+    "question": "An intermediate coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 58,
+    "question": "Last coat of the paint is called",
+    "type": "single",
+    "options": [
+      "Finishing coat",
+      "Boot topping",
+      "Primer",
+      "Under coat"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 59,
+    "question": "Thinner provide",
+    "type": "single",
+    "options": [
+      "Reduce consistency",
+      "Increase penetration",
+      "Reduce gloss",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 60,
+    "question": "Red lead and Zinc chromate are the two common type of",
+    "type": "single",
+    "options": [
+      "Paints",
+      "Thinners",
+      "Primers",
+      "All of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 61,
+    "question": "What is HAVS",
+    "type": "single",
+    "options": [
+      "Hand aimed vibration syndrome",
+      "Hand arm vibration syndrome",
+      "Head arm vertical syndrome",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 62,
+    "question": "The common work done in the dry dock",
+    "type": "single",
+    "options": [
+      "Checking and removel of anodes",
+      "Cleaning of sea chests and strom valves",
+      "Inspection of rudder and propeller",
+      "All of the above"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 63,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "51 bar",
+      "50 psi",
+      "50 bar",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_63_1.webp"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "51 bar",
+      "3.4 psi",
+      "50 bar",
+      "3.4 bar"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_63_1.webp"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "The reading on the pressure gauge",
+    "type": "single",
+    "options": [
+      "4800 bar",
+      "4800 psi",
+      "330 psi",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_65_1.webp"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Identify the picture",
+    "type": "single",
+    "options": [
+      "pressure regulator",
+      "Pressure gauge",
+      "Pressure regulator with pressure gauge",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_66_1.webp"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "bolt",
+      "Bolt and Nut",
+      "Nut",
+      "Lock washer"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_67_1.webp"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "A machinery failure alarm activated in the engine room",
+    "type": "single",
+    "options": [
+      "Due to fire in the engine room",
+      "Automatically on any machinery failure",
+      "Due to collision of the ship",
+      "From steering compartment"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 69,
+    "question": "The type of engine normally used for generators on a ship is ------------------------ --",
+    "type": "single",
+    "options": [
+      "4 Stroke",
+      "Long stroke",
+      "1 stroke",
+      "2 stroke"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 70,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Nail",
+      "Button",
+      "copper pin",
+      "Keys",
+      "paper clip"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_70_1.webp"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "lock Washer",
+      "spring washer",
+      "single thread",
+      "castle"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_71_1.webp"
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "gun",
+      "spray paint",
+      "Special air nozzle",
+      "bearing puller"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_72_1.webp"
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "feeler gages",
+      "pitch gauge",
+      "measuring tape",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_73_1.webp"
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Heat",
+      "Oxygen",
+      "Fire Triangle",
+      "Fule"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_74_1.webp"
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Fuel",
+      "Fire Quadrant",
+      "Chain Reaction",
+      "Oxygen"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_75_1.webp"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Vernier Caliper",
+      "Micrometer",
+      "Dial Guage",
+      "Depth Gauge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_76_1.webp"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "spray",
+      "jet",
+      "shut",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_77_1.webp"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Dip stick",
+      "spark lighter",
+      "gas lighter",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_78_1.webp"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Identify the picture No: 6.7.8.9.10. given",
+    "type": "multi",
+    "options": [
+      "Crank Pin",
+      "Inlet Valve",
+      "Bottom end bearing",
+      "Piston ring",
+      "Piston",
+      "Connecting Rod",
+      "Rocker arm",
+      "Push Rod",
+      "Dip Stick / Oil level gauge"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      5,
+      8
+    ],
+    "images": [
+      "images/q_79_1.webp"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Identify the picture No: 1,2,3,4,5 given",
+    "type": "multi",
+    "options": [
+      "Cylinder head cover",
+      "Inlet Valve",
+      "Push Rod",
+      "Piston",
+      "Connecting Rod",
+      "Piston Ring",
+      "Rocker arm",
+      "Crank Pin"
+    ],
+    "answers": [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_79_1.webp"
+    ]
+  }
+]

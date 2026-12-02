@@ -1,0 +1,669 @@
+[
+  {
+    "id": 321,
+    "question": "\"Hand Gloves\" are utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Eyes",
+      "Feet",
+      "Nose & mouth, Face",
+      "Hands"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 322,
+    "question": "Boiler Suit\" is utilised to protect______________",
+    "type": "single",
+    "options": [
+      "Body",
+      "Feet",
+      "Nose & mouth, Face",
+      "Hands"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 323,
+    "question": "What is the most likely cause of \"Cuts\"",
+    "type": "single",
+    "options": [
+      "Flying dust",
+      "Fall",
+      "Sharp objects",
+      "Too much noise."
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 324,
+    "question": "What is the most likely cause of \"Particle in eye\"",
+    "type": "single",
+    "options": [
+      "Flying dust",
+      "Fall",
+      "Sharp objects",
+      "Lack of oxygen"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 325,
+    "question": "What is the most likely cause of \"Suffocation\"",
+    "type": "single",
+    "options": [
+      "Electrical Equipment",
+      "Fall",
+      "Sharp objects",
+      "Lack of oxygen"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 326,
+    "question": "A \"BOLT\" has",
+    "type": "single",
+    "options": [
+      "Double pitch thread",
+      "Thread at both ends",
+      "Threads at one end with a slot at the other end",
+      "Hexagonal head at one end and threads at the other end"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 327,
+    "question": "For lifting a heavy load, you will use",
+    "type": "single",
+    "options": [
+      "Hydraulic Jack",
+      "Chain Block",
+      "Air Cylinder",
+      "Eye bolt"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 328,
+    "question": "A \"STUD\" has",
+    "type": "single",
+    "options": [
+      "Double pitch threads",
+      "Thread at both ends",
+      "Threads at one end with a slot at the other end",
+      "Hexagonal head and thread at the other end"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 329,
+    "question": "Identify the image No 1 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 330,
+    "question": "Identify the image No 2 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "First-aid post",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 331,
+    "question": "Identify the image No 3 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Stretcher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 332,
+    "question": "Identify the image No 4 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 333,
+    "question": "Identify the image No 5 from the following picture",
+    "type": "single",
+    "options": [
+      "Eye Wash",
+      "Fire Extinguisher",
+      "Emergency Exit",
+      "Safety Shower"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_329_1.webp"
+    ]
+  },
+  {
+    "id": 334,
+    "question": "What is the meaning of \"SIGN No 1\" in general ?",
+    "type": "single",
+    "options": [
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 335,
+    "question": "What is the meaning of \"SIGN No 2\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 336,
+    "question": "What is the meaning of \"SIGN No 3\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 337,
+    "question": "What is the meaning of \"SIGN No 4\" in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 338,
+    "question": "What is the meaning of \"SIGN No 5' in general ?",
+    "type": "single",
+    "options": [
+      "Fire",
+      "Do not Obey",
+      "Obey",
+      "Danger",
+      "Safety",
+      "Stop"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_334_1.webp"
+    ]
+  },
+  {
+    "id": 339,
+    "question": "Your Safety onboard is partly YOUR OWN responsibility.",
+    "type": "single",
+    "options": [
+      "False",
+      "True"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 340,
+    "question": "Valves and seats can wear due to erosion, corrosion or due to mechanical damage operation.",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 341,
+    "question": "Identify the parts 2,4,8,and 10",
+    "type": "multi",
+    "options": [
+      "Hand wheel",
+      "Valve stem",
+      "Valve cover",
+      "Stuffing box",
+      "Valve disc",
+      "Valve casing",
+      "Valve seat"
+    ],
+    "answers": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_341_1.webp"
+    ]
+  },
+  {
+    "id": 342,
+    "question": "Identify the parts no- 6,7,8 and 9",
+    "type": "multi",
+    "options": [
+      "Guide",
+      "Yoke Bush",
+      "Body seat ring",
+      "Disc",
+      "Bush",
+      "Bonnet Gasket"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_342_1.webp"
+    ]
+  },
+  {
+    "id": 343,
+    "question": "Identify the parts no- 2,5,8 and 9",
+    "type": "multi",
+    "options": [
+      "Guide",
+      "Yoke Bush",
+      "valve Stem",
+      "Gland packing",
+      "Disc",
+      "Body seat ring"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_342_1.webp"
+    ]
+  },
+  {
+    "id": 344,
+    "question": "Identify the parts no- 5,6,7 and 8",
+    "type": "multi",
+    "options": [
+      "Cover",
+      "Cover studs",
+      "Body",
+      "Disc",
+      "seat ring",
+      "Cover nuts",
+      "Cover Gasket"
+    ],
+    "answers": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "images": [
+      "images/q_344_1.webp"
+    ]
+  },
+  {
+    "id": 345,
+    "question": "While bunkering is going on, what will be the most important thing to monitor",
+    "type": "single",
+    "options": [
+      "Oil sounding in the tank being filled",
+      "Oil sample is being taken",
+      "Temperature of oil being supplied",
+      "Oil sounding in bunker barge"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 346,
+    "question": "The give picture is of a",
+    "type": "multi",
+    "options": [
+      "Two way Cock",
+      "Four way cock",
+      "Ball Valve",
+      "Three Way Cock"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_346_1.webp"
+    ]
+  },
+  {
+    "id": 347,
+    "question": "Identify the valve which will prevent back flow",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_347_1.webp",
+      "images/q_347_2.webp",
+      "images/q_347_3.webp"
+    ]
+  },
+  {
+    "id": 348,
+    "question": "Identify the free flow valve",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_348_1.webp"
+    ]
+  },
+  {
+    "id": 349,
+    "question": "Identify the non return valve",
+    "type": "multi",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_347_3.webp"
+    ]
+  },
+  {
+    "id": 350,
+    "question": "\"SPRING\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Ball Valve",
+      "Gate Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 351,
+    "question": "Most common use of Cock is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Ballast line",
+      "Steam line",
+      "Gauge glass"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 352,
+    "question": "\"HAND WHEEL\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Ball Valve",
+      "Gate Valve / Globe Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 353,
+    "question": "Most common use of Non Return valve is ___________",
+    "type": "single",
+    "options": [
+      "Bilge line",
+      "Ballast line",
+      "Steam line",
+      "Gauge glass"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 354,
+    "question": "\"SOLENOID\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Turbo Charger",
+      "Electrically Operated",
+      "Gate Valve",
+      "Safety Valve"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 355,
+    "question": "Overboard discharge from accommodation",
+    "type": "single",
+    "options": [
+      "Swing valve",
+      "Ball valve",
+      "Butterfly valve",
+      "Cock valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 356,
+    "question": "The Function of \"FILTER\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 357,
+    "question": "\"HYDRAULIC DEVICE\" is an actuator for___________",
+    "type": "single",
+    "options": [
+      "Exhaust Valve",
+      "Ball Valve",
+      "Relief Valves",
+      "Safety Valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 358,
+    "question": "What Maintenance task should be carried out on Valves",
+    "type": "single",
+    "options": [
+      "Furnace & Tubes Cleaning & Inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Grinding and gland packing renewal",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 359,
+    "question": "Most common use of Fire hydrant is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Gauge glass",
+      "Steam line",
+      "Ballast line"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 360,
+    "question": "The give picture is of a",
+    "type": "multi",
+    "options": [
+      "Three way valve",
+      "Ball valve",
+      "Two way valve",
+      "Four way valve"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_360_1.webp"
+    ]
+  }
+]

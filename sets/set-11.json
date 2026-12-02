@@ -1,0 +1,674 @@
+[
+  {
+    "id": 401,
+    "question": "What Maintenance task should be carried out on Pumps",
+    "type": "single",
+    "options": [
+      "Impeller, wear rings and rotor assembly inspection",
+      "Basket cleaning & wire mesh inspection",
+      "Cleaning, varnishing, baking and insulation check",
+      "Cylinder head with inlet and exhaust valves overhaul and inspection"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 402,
+    "question": "The Function of \"FILTERS\" is to",
+    "type": "single",
+    "options": [
+      "Control Flow",
+      "Store Air",
+      "Remove Solid impurities from fuels",
+      "Ventilation"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 403,
+    "question": "Pump most commonly used for L.O. system of generator engines is _________ type.",
+    "type": "single",
+    "options": [
+      "Reciprocating",
+      "Gear",
+      "Screw",
+      "Vane"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 404,
+    "question": "The unit of Tank Capacity/content is",
+    "type": "single",
+    "options": [
+      "Kg/cm2 or Bar",
+      "Cubic meters or Liters",
+      "Minutes",
+      "Kilowatt"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 405,
+    "question": "A cooler is a type of ________",
+    "type": "single",
+    "options": [
+      "Heat exchanger",
+      "Air conditioner",
+      "Compressor",
+      "Machine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 406,
+    "question": "Most common use of Fire hydrant is ___________",
+    "type": "single",
+    "options": [
+      "Deck water line",
+      "Gauge glass",
+      "Steam line",
+      "Ballast line"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 407,
+    "question": "Oil cargo is discharged from tankers using",
+    "type": "single",
+    "options": [
+      "Vane type pump",
+      "Screw pump",
+      "Gear pump",
+      "Centrifugal pump"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 408,
+    "question": "Which of the following is not a ‘Heat Exchanger’?",
+    "type": "single",
+    "options": [
+      "Air cooler",
+      "Fridge condenser",
+      "Fuel injector",
+      "Oil heater"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 409,
+    "question": "Pyrometers are commonly used for",
+    "type": "single",
+    "options": [
+      "Cooling water",
+      "Exhaust temperature",
+      "Lubricaing oil Pressure",
+      "Lubricating oils"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 410,
+    "question": "Centrifugal Pump is a part of the _________________ system.",
+    "type": "single",
+    "options": [
+      "Fuel oil",
+      "Propulsion",
+      "Ballast",
+      "Bilge"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 411,
+    "question": "A gear pump is most suited for",
+    "type": "single",
+    "options": [
+      "Water",
+      "Gas",
+      "Oil",
+      "Air"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 412,
+    "question": "On board ships a fire pump is a type of",
+    "type": "single",
+    "options": [
+      "Reciprocating",
+      "Centrifugal",
+      "Screw",
+      "Gear"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 413,
+    "question": "Waste material generated during maintenance work are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Fresh water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 414,
+    "question": "Which of the following waste material generated during maintenance work can be burnt in incinerator are (more than on answer)",
+    "type": "multi",
+    "options": [
+      "Broken parts, rejected parts, metal shavings",
+      "waste oil and grease",
+      "Oily rags, oily soaked waste",
+      "Dirty water",
+      "Wood, saw dust, paper packing material"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 415,
+    "question": "A pump is not a device that transfers energy to a fluid passing through it.",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 416,
+    "question": "Pumps change both the velocity and the pressure of the fluid passing through it",
+    "type": "single",
+    "options": [
+      "True",
+      "Flase"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 417,
+    "question": "The ratio of Velocity and Pressure changes depends upon the type and the speed of the pump",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 418,
+    "question": "Reciprocating Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 419,
+    "question": "Centrifugal Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 420,
+    "question": "Gear Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 421,
+    "question": "Screw Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 422,
+    "question": "Eductors",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      4
+    ],
+    "images": []
+  },
+  {
+    "id": 423,
+    "question": "Hand Pump (Reciprocating Type)",
+    "type": "single",
+    "options": [
+      "Bilge pump (small),electric drive",
+      "S.W & F.W circulating pumps",
+      "Fuel oil and L.O. pumps",
+      "ME lubricating oil,",
+      "For stripping of ballast tanks",
+      "Priming oil system before starting the engine"
+    ],
+    "answers": [
+      5
+    ],
+    "images": []
+  },
+  {
+    "id": 424,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 425,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_425_1.webp"
+    ]
+  },
+  {
+    "id": 426,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_426_1.webp"
+    ]
+  },
+  {
+    "id": 427,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Bilge pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_427_1.webp"
+    ]
+  },
+  {
+    "id": 428,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Reciprocating pump",
+      "Gear pump",
+      "Vane pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 429,
+    "question": "Identify the Pump",
+    "type": "single",
+    "options": [
+      "Hand pump",
+      "Gear pump",
+      "Centrifugal pump",
+      "Screw pump"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_429_1.webp"
+    ]
+  },
+  {
+    "id": 430,
+    "question": "Identify the Item",
+    "type": "single",
+    "options": [
+      "Hand pump",
+      "Gear pump",
+      "Centrifugal pump",
+      "Screw pump",
+      "Eductors"
+    ],
+    "answers": [
+      4
+    ],
+    "images": [
+      "images/q_430_1.webp"
+    ]
+  },
+  {
+    "id": 431,
+    "question": "Hand Pump (Reciprocating Type) is fitted on generator engines for priming lub oil system before starting the engine",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 432,
+    "question": "Eductors are used for stripping of ballast tanks and creating vacuum in fresh water generator",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 433,
+    "question": "Sludge pumps are single screw pump",
+    "type": "single",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 434,
+    "question": "Identify the parts 1,2,3 and 4",
+    "type": "multi",
+    "options": [
+      "Suction valve",
+      "Inlet to pump",
+      "Strainer",
+      "Vent valve",
+      "Discharge valve",
+      "Out let to pump"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 435,
+    "question": "Identify the parts 1,2, and 4",
+    "type": "multi",
+    "options": [
+      "Power rotor",
+      "Screw",
+      "Rotor Housing",
+      "Idler",
+      "Gear"
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_425_1.webp"
+    ]
+  },
+  {
+    "id": 436,
+    "question": "Identify the parts 1,2,3 and 5",
+    "type": "multi",
+    "options": [
+      "Impeller",
+      "Coupling Spacer",
+      "Impeller wear ring",
+      "Bearing bush",
+      "Casing wear ring",
+      "Top Cover",
+      "Soft Packed Gland"
+    ],
+    "answers": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_427_1.webp"
+    ]
+  },
+  {
+    "id": 437,
+    "question": "Identify the parts 1,2,3 and 4",
+    "type": "multi",
+    "options": [
+      "Suction valve",
+      "Inlet to pump",
+      "Strainer",
+      "Vent valve",
+      "Discharge valve",
+      "Out let to pump"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_424_1.webp"
+    ]
+  },
+  {
+    "id": 438,
+    "question": "Identify the parts 1 and 2",
+    "type": "multi",
+    "options": [
+      "Protective cowl",
+      "Metal Gauze",
+      "Cover",
+      "Filter"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": [
+      "images/q_438_1.webp"
+    ]
+  },
+  {
+    "id": 439,
+    "question": "Identify the parts 1, 2 3 and 5",
+    "type": "multi",
+    "options": [
+      "Idler Gear",
+      "Drive Gear",
+      "Case seal",
+      "Seal",
+      "Drive shaft",
+      "Bushing"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_426_1.webp"
+    ]
+  },
+  {
+    "id": 440,
+    "question": "Identify the parts 1 and 2",
+    "type": "multi",
+    "options": [
+      "Packing Ring",
+      "Shaft sleeve",
+      "Gland",
+      "Ring joints"
+    ],
+    "answers": [
+      0,
+      1
+    ],
+    "images": [
+      "images/q_440_1.webp"
+    ]
+  }
+]

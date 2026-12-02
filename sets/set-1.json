@@ -1,0 +1,723 @@
+[
+  {
+    "id": 1,
+    "question": "Select part number 6,8,9 from the following picture",
+    "type": "multi",
+    "options": [
+      "spindle",
+      "Disk (valve)",
+      "back seat",
+      "Flange body",
+      "cover",
+      "volute casing",
+      "Body seat ring"
+    ],
+    "answers": [
+      0,
+      1,
+      6
+    ],
+    "images": [
+      "images/q_1_1.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Select part number 2,4,8,10 from the following picture",
+    "type": "multi",
+    "options": [
+      "bonnet",
+      "valve seat",
+      "yoke bush",
+      "valve stem spindle",
+      "hand wheel",
+      "stuffing box",
+      "valve casing"
+    ],
+    "answers": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "images": [
+      "images/q_2_1.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Select part number 1,4,5,8 from the following picture",
+    "type": "multi",
+    "options": [
+      "hand wheel",
+      "yoke",
+      "bonnet (cover)",
+      "body",
+      "gland packing",
+      "weld disk (valve)"
+    ],
+    "answers": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "images": [
+      "images/q_3_1.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Select part number 5,3,6,1 from the following picture",
+    "type": "multi",
+    "options": [
+      "hinge pin",
+      "cover gasket",
+      "body",
+      "cover nuts",
+      "guide caste",
+      "disk"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_4_1.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Select part number 10,8,6,4 from the following picture",
+    "type": "multi",
+    "options": [
+      "casing",
+      "discharge",
+      "wearing",
+      "coupling",
+      "foundation",
+      "impeller"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_5_1.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Select part number 9,6,1,5 from the following picture",
+    "type": "multi",
+    "options": [
+      "horizontal shaft",
+      "motor",
+      "frame",
+      "spiral gear",
+      "bowl"
+    ],
+    "answers": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_6_1.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Select part number 8,11,9,3 from the following picture",
+    "type": "multi",
+    "options": [
+      "column",
+      "motor",
+      "drill",
+      "belt",
+      "table clamp",
+      "spindle"
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "images": [
+      "images/q_7_1.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Identify the picture given below",
+    "type": "single",
+    "options": [
+      "four way cock",
+      "butterfly valve",
+      "three way cock",
+      "solenoid valve"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_8_1.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "five way cock",
+      "two way cock",
+      "four way cock",
+      "three way cock"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_365_1.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "ball valve",
+      "ball type check valve",
+      "check valve",
+      "quick closing valve"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_10_1.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "oil measures",
+      "grease gun",
+      "grease",
+      "oil can"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_11_1.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "oil filter",
+      "grease gun",
+      "oil can",
+      "oil measures"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_12_1.webp"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "can",
+      "oil can",
+      "grease gun",
+      "oil"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_13_1.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "soft packing",
+      "rubber packing",
+      "thermal materials",
+      "felt"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_14_1.webp"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "pitch gauge",
+      "feeler gauge",
+      "measuring tape",
+      "poker gauge"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_15_1.webp"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "multimeter",
+      "Ammeter",
+      "clamp meter",
+      "voltmeter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_16_1.webp"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "multimeter",
+      "clamp meter",
+      "megger",
+      "voltmeter"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_17_1.webp"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "fire alarm",
+      "frequency meter",
+      "megger",
+      "multimeter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_18_1.webp"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Digital multimeter",
+      "clamp meter",
+      "Megger",
+      "voltmeter"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_19_1.webp"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Megger",
+      "Digital multimeter",
+      "clamp meter",
+      "frequency meter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_20_1.webp"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Digital multimeter",
+      "clamp meter",
+      "Megger",
+      "frequency meter"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_21_1.webp"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "three core wire",
+      "two core wire",
+      "four core wire",
+      "multi core wire",
+      "single core"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_22_1.webp"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Hole punch",
+      "center punch",
+      "Tester",
+      "scriber"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_23_1.webp"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Grinding machine",
+      "Portable drilling machine",
+      "Drilling machine",
+      "None of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_24_1.webp"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "valve",
+      "portable grinding machine",
+      "Drilling machine",
+      "Fixed Grinding machine"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_25_1.webp"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "printer",
+      "tv",
+      "monitor",
+      "cpu"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_26_1.webp"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "mouse",
+      "monitor",
+      "keyboard",
+      "laptop"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_27_1.webp"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Select part number 7,20,6,5 from the following picture",
+    "type": "multi",
+    "options": [
+      "Drive plate",
+      "Tool post",
+      "Hand wheel",
+      "Live Centre",
+      "Spindle sleeve",
+      "Compound rest"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images": [
+      "images/q_28_1.webp"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "wrong answer",
+      "pipe vice",
+      "Drill Vice",
+      "bench vice"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_29_1.webp"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "B clamp",
+      "G clamp",
+      "L clamp",
+      "hacksaw"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_30_1.webp"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Holder",
+      "Earth clamp",
+      "Electrode dryer",
+      "Cable"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_31_1.webp"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "lathe machine",
+      "drilling machine",
+      "Grinding machine",
+      "Welding Transformer"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_32_1.webp"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "flash arrestor",
+      "flash back arrestor",
+      "connecter",
+      "Nipple"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_33_1.webp"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Measuring tape",
+      "Sounding rod",
+      "Level gauge",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_34_1.webp"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "remote level indicators",
+      "sounding rod",
+      "Sounding Tape",
+      "None of the above"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_35_1.webp"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "portable foam extinguisher",
+      "Non- portable foam type Extinguisher",
+      "Semi- portable foam type Extinguisher",
+      "none of the above"
+    ],
+    "answers": [
+      1
+    ],
+    "images": [
+      "images/q_36_1.webp"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Co2",
+      "water type",
+      "Non- Portable Dry powder",
+      "Portable Dry powder"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_37_1.webp"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "smoke detector",
+      "nozzle",
+      "Foam Monitor",
+      "Extinguisher"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_38_1.webp"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "blow lamp",
+      "grease gun",
+      "grease pump",
+      "none of above"
+    ],
+    "answers": [
+      0
+    ],
+    "images": [
+      "images/q_39_1.webp"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Identify the picture given",
+    "type": "single",
+    "options": [
+      "Co2 Alarm",
+      "smoke detector",
+      "Fire Detector",
+      "Flame detector"
+    ],
+    "answers": [
+      3
+    ],
+    "images": [
+      "images/q_40_1.webp"
+    ]
+  }
+]

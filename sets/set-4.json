@@ -1,0 +1,608 @@
+[
+  {
+    "id": 121,
+    "question": "Identify the Parts/ Picture A",
+    "type": "single",
+    "options": [
+      "Dowel pin",
+      "Split pin",
+      "Spring pin",
+      "Tapper pin"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_121_1.webp"
+    ]
+  },
+  {
+    "id": 122,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Split pin",
+      "Taper pin",
+      "Dowel pin",
+      "Spring pin"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_122_1.webp"
+    ]
+  },
+  {
+    "id": 123,
+    "question": "Identify the Parts/ Picture",
+    "type": "single",
+    "options": [
+      "Wire",
+      "Lock pin",
+      "Lock wire",
+      "Spring wire"
+    ],
+    "answers": [
+      2
+    ],
+    "images": [
+      "images/q_123_1.webp"
+    ]
+  },
+  {
+    "id": 124,
+    "question": "The purpose of Fuel Oil in a Diesel engine is to",
+    "type": "single",
+    "options": [
+      "Reduce friction",
+      "Turn turbo charger",
+      "Cause explosion",
+      "Give power"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 125,
+    "question": "What is to be checked on a running Main engine, during watch.",
+    "type": "single",
+    "options": [
+      "Discharge pressure of liquid",
+      "Oil coming out of water side",
+      "Steering angle",
+      "Exhaust temperature"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 126,
+    "question": "Piston in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Rotates in place",
+      "Stays in place",
+      "Oscillates"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 127,
+    "question": "The purpose of Exhaust valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Stop fuel",
+      "Combustion Gases",
+      "Fresh air intake",
+      "Fuel inlet"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 128,
+    "question": "The purpose of \"COMPRESSED AIR\" in a diesel engine is to_________________",
+    "type": "single",
+    "options": [
+      "Start Engine",
+      "Gives Power",
+      "Controls fuel Supply",
+      "Turns turbo Charger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 129,
+    "question": "Turning gear on main engine is provided for",
+    "type": "single",
+    "options": [
+      "Remove exhausts gases from cylinders",
+      "Ensure turning of the propeller",
+      "Releasing parts if jammed",
+      "Turning the engine during overhaul."
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 130,
+    "question": "The purpose of Lubricating Oil in a Diesel engine is to ______",
+    "type": "single",
+    "options": [
+      "Gives power",
+      "Reduces friction",
+      "Increases air supply",
+      "Turns turbo charger"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 131,
+    "question": "The purpose of Relief valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Fresh air intake",
+      "Compress air",
+      "Safety",
+      "Fuel inlet"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 132,
+    "question": "Fuel injectors on diesel engines operate at a pressure greater than______________",
+    "type": "single",
+    "options": [
+      "Starting air",
+      "Scavenge",
+      "Compression",
+      "Lubricating Oil"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 133,
+    "question": "Exhaust Gas from a Diesel engine is used to ____________.",
+    "type": "single",
+    "options": [
+      "Increase air supply",
+      "Reduce friction",
+      "Turn turbo charger",
+      "Give power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 134,
+    "question": "Turbo chargers on diesel engine",
+    "type": "single",
+    "options": [
+      "Increases pressure of intake air",
+      "Increases RPM",
+      "Decreases the pressure of intake air",
+      "Acts as fuel charger"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 135,
+    "question": "While a diesel engine is operating, one of the important pressures to check is ___",
+    "type": "single",
+    "options": [
+      "Exhaust Gas",
+      "Starting air",
+      "Lubricating oil",
+      "Steam pressure"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 136,
+    "question": "Exhaust valve in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Rotates in place",
+      "Stays in place",
+      "Opens and closes"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 137,
+    "question": "If cooling water pressure is less in a diesel engine, the engine will:",
+    "type": "single",
+    "options": [
+      "Get overheated",
+      "Make more noise",
+      "Cool down too much",
+      "Not start"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 138,
+    "question": "Purpose of fresh water circulation through diesel engine cylinder is to",
+    "type": "single",
+    "options": [
+      "Remove heat of combustion",
+      "Prevent corrosion",
+      "Clean exhaust gases",
+      "Lubricate moving parts"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 139,
+    "question": "Diesel engine bearings will get damaged if supply of ……… is not enough",
+    "type": "single",
+    "options": [
+      "Lubricating Oil",
+      "Fuel",
+      "Air",
+      "Water"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 140,
+    "question": "Connecting rod in a Diesel engine ___________.",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Oscillates",
+      "Rotates in place",
+      "Stays in place"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 141,
+    "question": "Thrust block for main engine is fitted at the",
+    "type": "single",
+    "options": [
+      "Aft side of Engine",
+      "End of the cam shaft",
+      "Tail Shaft",
+      "Forward side of Engine"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 142,
+    "question": "The purpose of Injector valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Compress air",
+      "Fuel inlet",
+      "Safety",
+      "Fresh air intake"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 143,
+    "question": "The type of Engine normally used for Generators on a ship is____________________",
+    "type": "single",
+    "options": [
+      "4 Stroke",
+      "2 Stroke",
+      "Medium Stroke",
+      "6 Stroke"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 144,
+    "question": "Exhaust Gas Economizer produces",
+    "type": "single",
+    "options": [
+      "Inert gas",
+      "Fresh water",
+      "Steam",
+      "Electricity"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 145,
+    "question": "A Cam shaft on a diesel engine operates_____________",
+    "type": "single",
+    "options": [
+      "Fuel injection pumps",
+      "Fuel valves",
+      "Starting Valve",
+      "Flywheel"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 146,
+    "question": "The purpose of Starting valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Supply Starting air",
+      "Fresh air intake",
+      "Fuel inlet",
+      "Safety"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 147,
+    "question": "Which of the following Item is NOT fitted on the cylinder head of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Exhaust valve",
+      "Turbo charger",
+      "Indicator valve",
+      "Starting valve"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 148,
+    "question": "Which of the following Item is NOT a moving part of a diesel engine?",
+    "type": "single",
+    "options": [
+      "Piston",
+      "Crankcase",
+      "Crankshaft",
+      "Connecting rod"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 149,
+    "question": "Crankshaft in a Diesel engine __________",
+    "type": "single",
+    "options": [
+      "Moves up and down",
+      "Stays in place",
+      "Oscillates",
+      "Rotates in place"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 150,
+    "question": "The purpose of Inlet valve on a generator engine is for ___________________.",
+    "type": "single",
+    "options": [
+      "Compress air",
+      "Safety",
+      "Fuel intake",
+      "Fresh air intake"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 151,
+    "question": "Function of crankcase lubricating oil in a diesel engine is to reduce friction between moving parts, cooling the parts and to _________________.",
+    "type": "single",
+    "options": [
+      "Supply power",
+      "Turn the crankshaft",
+      "Improve combustion",
+      "Prevent corrosion"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 152,
+    "question": "For good combustion, the colour of the exhaust from a diesel engine should be",
+    "type": "single",
+    "options": [
+      "Light grey",
+      "Light brown",
+      "Colourless",
+      "Bluish White"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 153,
+    "question": "Function of a crankcase relief door is to:",
+    "type": "single",
+    "options": [
+      "Detect mist inside the crankcase",
+      "Stop the engine",
+      "Reduce the speed of the engine",
+      "Release excess pressure from crankcase"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 154,
+    "question": "A 'machinery failure Alarm' in the engine room is activated:",
+    "type": "single",
+    "options": [
+      "Due to collision of the ship",
+      "From the bridge",
+      "Automatically on machinery failure",
+      "Due to a fire in the engine room"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 155,
+    "question": "When starting engine on diesel oil, before injection the oil is heated",
+    "type": "single",
+    "options": [
+      "Only if necessary in cold climate",
+      "To same temp as heavy oil",
+      "By mixing with steam",
+      "By passing through the purifier"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 156,
+    "question": "Exhaust gases from the main engine go to the atmosphere through ________",
+    "type": "single",
+    "options": [
+      "Oil fired boiler",
+      "Inert gas generator",
+      "Exhaust gas boiler",
+      "Exhaust fan"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  },
+  {
+    "id": 157,
+    "question": "Function of a cylinder head relief valve is to",
+    "type": "single",
+    "options": [
+      "Stop the engine",
+      "Prevent crankcase explosion",
+      "Reduce the speed of the engine",
+      "Release excessive pressure"
+    ],
+    "answers": [
+      3
+    ],
+    "images": []
+  },
+  {
+    "id": 158,
+    "question": "Speed of a diesel engine is adjusted by changing the supply of",
+    "type": "single",
+    "options": [
+      "Lubricating Oil",
+      "Fuel",
+      "Water",
+      "Air"
+    ],
+    "answers": [
+      1
+    ],
+    "images": []
+  },
+  {
+    "id": 159,
+    "question": "Before starting a generator engine, LO hand pump should be operated to",
+    "type": "single",
+    "options": [
+      "Supply lubricating oil to moving parts",
+      "Warm up the engine",
+      "Turn the engine",
+      "Check the level of the tank"
+    ],
+    "answers": [
+      0
+    ],
+    "images": []
+  },
+  {
+    "id": 160,
+    "question": "The purpose of Cooling Water in a Diesel engine is to _",
+    "type": "single",
+    "options": [
+      "Reduces friction",
+      "Turns turbo charger",
+      "Removes heat",
+      "Gives power"
+    ],
+    "answers": [
+      2
+    ],
+    "images": []
+  }
+]
